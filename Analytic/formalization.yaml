@@ -7,7 +7,7 @@ project:
       github: XenoAmess
       orcid: "0009-0006-3097-0405"
   responsible_maintainers: ["Jin Xu"]
-  license: MIT AND Apache-2.0
+  license: MIT
 classification:
   arxiv: [math.CO, math.NT]
   msc2020: [05A05, 05A15, 11N36]
@@ -29,7 +29,8 @@ sources:
     id: "https://github.com/lefttosolve2/open-math-agents/tree/b8874927eda292dcb6dfefe1f74c44821ac5c4b3"
     authors: ["Guillaume Baud and the Left to Solve contributors"]
     relationship: background
-    note: "Adapted Lean proofs in FullCoverBase and FullCoverH1 through H4. See their source headers, NOTICE.oma and LICENSE.oma."
+    license: Apache-2.0
+    note: "Third-party Apache-2.0 sources. Adapted Lean proofs in FullCoverBase and FullCoverH1 through H4. See their source headers, NOTICE.oma and LICENSE.oma."
 status:
   scope: "Residue coverage and the reduction to two Landau estimates. The Landau estimates are hypotheses."
   sorry_count: 0
