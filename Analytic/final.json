@@ -1,0 +1,24 @@
+{
+  "challenge_module": "FinalStatement",
+  "solution_module": "JacobsthalGain",
+  "theorem_names": [
+    "Consequences.combined",
+    "Consequences.comparisons",
+    "Consequences.estimates",
+    "Consequences.finite_gain",
+    "Consequences.rho_size",
+    "Delay.minimum",
+    "JacobsthalGain.corollary",
+    "JacobsthalGain.exact_cost",
+    "JacobsthalGain.intervals",
+    "JacobsthalGain.nearby",
+    "JacobsthalGain.uniform_local",
+    "Landau.maximum",
+    "Primorial.least"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

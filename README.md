@@ -262,3 +262,16 @@ logarithm exponent 45. StrongTheta adapts the
 [Left to Solve proof for Erdos67](https://github.com/lefttosolve2/open-math-agents/tree/b8874927eda292dcb6dfefe1f74c44821ac5c4b3)
 identified in its header, under the [Apache License 2.0](Analytic/LICENSE.oma)
 and [upstream notices](Analytic/NOTICE.oma).
+
+## Local comparison and the unconditional gain
+
+LocalBound derives the local comparison from an explicit supply of primes.
+At the critical slope we exchange two second powers for one new prime.
+The iteration bounds the benefit plus slack by 33 times the slope.
+Final also proves the logarithmic limit 3/4 and the finite gain.
+
+Final supplies the primes and the covered intervals by proved theorems.
+JacobsthalGain.nearby gives the comparison with factor exp(41).
+JacobsthalGain.corollary uses the original definitions of H, g and Y
+and has no hypotheses. Earlier scope notes describe the individual
+intermediate checks, including the conditional reductions.
