@@ -1,0 +1,5159 @@
+{
+  "paper": {
+    "paper_id": "permutation-powers",
+    "paper_version": "v1",
+    "paper_doi": "10.5281/zenodo.25646111",
+    "paper_concept_doi": "10.5281/zenodo.25646110"
+  },
+  "mode": "full",
+  "profile": "palomar-standard-v1",
+  "registration": false,
+  "pipeline_commit": "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8",
+  "declarations": {
+    "Afterword.bounds": [
+      "Afterword"
+    ],
+    "Afterword.logarithmic": [
+      "Afterword"
+    ],
+    "Afterword.unbounded": [
+      "Afterword"
+    ],
+    "Alphabet.criterion_of_maximal": [
+      "Enumeration"
+    ],
+    "Alphabet.dominates": [
+      "Enumeration"
+    ],
+    "Alphabet.normalized_of_maximal": [
+      "Enumeration"
+    ],
+    "Alphabet.replace_word": [
+      "Enumeration"
+    ],
+    "Alphabet.witness_of_extension": [
+      "Enumeration"
+    ],
+    "ArithmeticWindow.assemble": [
+      "Reduction"
+    ],
+    "ArithmeticWindow.bill": [
+      "Reduction"
+    ],
+    "ArithmeticWindow.first": [
+      "Reduction"
+    ],
+    "ArithmeticWindow.piece": [
+      "Reduction"
+    ],
+    "ArithmeticWindow.projection": [
+      "Reduction"
+    ],
+    "ArithmeticWindow.shifted": [
+      "Reduction"
+    ],
+    "Assembled.corollary_reduction": [
+      "Pnt"
+    ],
+    "Assembled.count": [
+      "Pnt"
+    ],
+    "Assembled.prime_number": [
+      "Pnt"
+    ],
+    "Assembled.theta": [
+      "Pnt"
+    ],
+    "Assign.assemble": [
+      "Windows"
+    ],
+    "Assign.assignment": [
+      "Windows"
+    ],
+    "Assign.split_cross": [
+      "Windows"
+    ],
+    "Assign.split_join": [
+      "Windows"
+    ],
+    "Attain.coefficient": [
+      "Spectrum"
+    ],
+    "Attain.combine": [
+      "Spectrum"
+    ],
+    "Attain.empty": [
+      "Spectrum"
+    ],
+    "Attain.initial": [
+      "Spectrum"
+    ],
+    "Attain.minus": [
+      "Spectrum"
+    ],
+    "Attain.regularity": [
+      "Spectrum"
+    ],
+    "Attain.sufficiency": [
+      "Spectrum"
+    ],
+    "Attain.y": [
+      "Spectrum"
+    ],
+    "Automaton.absorbing_rejection": [
+      "Enumeration"
+    ],
+    "Automaton.advance": [
+      "Enumeration"
+    ],
+    "Automaton.clip": [
+      "Enumeration"
+    ],
+    "Automaton.closed": [
+      "Enumeration"
+    ],
+    "Automaton.constant_tail": [
+      "Enumeration"
+    ],
+    "Automaton.finite_states": [
+      "Enumeration"
+    ],
+    "Automaton.inflationary": [
+      "Enumeration"
+    ],
+    "Automaton.lift_sublist": [
+      "Enumeration"
+    ],
+    "Automaton.long_block": [
+      "Enumeration"
+    ],
+    "Automaton.mem_subsets": [
+      "Enumeration"
+    ],
+    "Automaton.mem_words": [
+      "Enumeration"
+    ],
+    "Automaton.recognizes": [
+      "Enumeration"
+    ],
+    "Automaton.recognizes_all": [
+      "Enumeration"
+    ],
+    "Automaton.run_spec": [
+      "Enumeration"
+    ],
+    "Automaton.short_test": [
+      "Enumeration"
+    ],
+    "Automaton.start": [
+      "Enumeration"
+    ],
+    "Automaton.states_length": [
+      "Enumeration"
+    ],
+    "Automaton.thin": [
+      "Enumeration"
+    ],
+    "Available.comparison": [
+      "LocalBound"
+    ],
+    "Available.down": [
+      "LocalBound"
+    ],
+    "Available.stock": [
+      "LocalBound"
+    ],
+    "Available.up": [
+      "LocalBound"
+    ],
+    "Available.width": [
+      "LocalBound"
+    ],
+    "Batches.cycle": [
+      "Batches"
+    ],
+    "Batches.entries": [
+      "Batches"
+    ],
+    "Batches.finite_union": [
+      "Batches"
+    ],
+    "Batches.periodic": [
+      "Batches"
+    ],
+    "Batches.split": [
+      "Batches"
+    ],
+    "Benefit.compare": [
+      "Benefit"
+    ],
+    "Benefit.factor": [
+      "Benefit"
+    ],
+    "Benefit.ratio": [
+      "Benefit"
+    ],
+    "Benefit.room": [
+      "Benefit"
+    ],
+    "Benefit.small_step": [
+      "Benefit"
+    ],
+    "Boundary.avoids312_root": [
+      "Windows"
+    ],
+    "Boundary.avoids_early": [
+      "Windows"
+    ],
+    "Boundary.firstHit_4132": [
+      "Windows"
+    ],
+    "Boundary.height_root": [
+      "Windows"
+    ],
+    "Boundary.hit_at_k": [
+      "Windows"
+    ],
+    "Boundary.no_finite_tests_4132": [
+      "Windows"
+    ],
+    "Boundary.permutes_root": [
+      "Windows"
+    ],
+    "Boundary.power_eq_turn": [
+      "Windows"
+    ],
+    "Brun.brackets": [
+      "Windows"
+    ],
+    "Brun.gap": [
+      "Windows"
+    ],
+    "Brun.indicator": [
+      "Windows"
+    ],
+    "Brun.moment": [
+      "Windows"
+    ],
+    "Brun.survival_bounds": [
+      "Windows"
+    ],
+    "Certificates.lower1": [
+      "Rows"
+    ],
+    "Certificates.lower10": [
+      "Rows"
+    ],
+    "Certificates.lower11": [
+      "Rows"
+    ],
+    "Certificates.lower12": [
+      "Rows"
+    ],
+    "Certificates.lower13": [
+      "Rows"
+    ],
+    "Certificates.lower14": [
+      "Rows"
+    ],
+    "Certificates.lower15": [
+      "Rows"
+    ],
+    "Certificates.lower2": [
+      "Rows"
+    ],
+    "Certificates.lower3": [
+      "Rows"
+    ],
+    "Certificates.lower4": [
+      "Rows"
+    ],
+    "Certificates.lower5": [
+      "Rows"
+    ],
+    "Certificates.lower6": [
+      "Rows"
+    ],
+    "Certificates.lower7": [
+      "Rows"
+    ],
+    "Certificates.lower8": [
+      "Rows"
+    ],
+    "Certificates.lower9": [
+      "Rows"
+    ],
+    "Champion.capped": [
+      "LocalBound"
+    ],
+    "Champion.crossing": [
+      "LocalBound"
+    ],
+    "Champion.cutoff": [
+      "LocalBound"
+    ],
+    "Champion.least_cross": [
+      "LocalBound"
+    ],
+    "Champion.mem": [
+      "LocalBound"
+    ],
+    "Champion.one": [
+      "LocalBound"
+    ],
+    "Champion.over": [
+      "LocalBound"
+    ],
+    "Champion.pair": [
+      "LocalBound"
+    ],
+    "Champion.small": [
+      "LocalBound"
+    ],
+    "Cluster.avoid": [
+      "Reduction"
+    ],
+    "Cluster.collect": [
+      "Reduction"
+    ],
+    "Cluster.few": [
+      "Reduction"
+    ],
+    "Cluster.fit_add": [
+      "Reduction"
+    ],
+    "Cluster.projects": [
+      "Reduction"
+    ],
+    "Cluster.survive": [
+      "Reduction"
+    ],
+    "Cluster.total_mass": [
+      "Reduction"
+    ],
+    "Cluster.weight": [
+      "Reduction"
+    ],
+    "Compact.finite_avoidance": [
+      "Windows"
+    ],
+    "Compact.finite_subfamily": [
+      "Windows"
+    ],
+    "Compact.finite_tests": [
+      "Windows"
+    ],
+    "Consequences.combined": [
+      "Final"
+    ],
+    "Consequences.comparisons": [
+      "Final"
+    ],
+    "Consequences.estimates": [
+      "Final"
+    ],
+    "Consequences.finite_gain": [
+      "Final"
+    ],
+    "Consequences.rho_size": [
+      "Final"
+    ],
+    "Crossing.advance": [
+      "LocalBound"
+    ],
+    "Crossing.exact_bound": [
+      "LocalBound"
+    ],
+    "Crossing.local_bound": [
+      "LocalBound"
+    ],
+    "Crossing.walk": [
+      "LocalBound"
+    ],
+    "CutOrder.above": [
+      "Order"
+    ],
+    "CutOrder.below": [
+      "Order"
+    ],
+    "CutOrder.grows": [
+      "Order"
+    ],
+    "CutOrder.law": [
+      "Order"
+    ],
+    "CutOrder.logratio_cut": [
+      "Order"
+    ],
+    "CutOrder.main_cut": [
+      "Order"
+    ],
+    "CutOrder.positive": [
+      "Order"
+    ],
+    "CutOrder.price": [
+      "Order"
+    ],
+    "CutOrder.ratio": [
+      "Order"
+    ],
+    "CutOrder.remainder": [
+      "Order"
+    ],
+    "CutOrder.small_error": [
+      "Order"
+    ],
+    "Decompose.blocks_step": [
+      "Windows"
+    ],
+    "Decompose.blocks_zero": [
+      "Windows"
+    ],
+    "Decompose.converse": [
+      "Windows"
+    ],
+    "Decompose.power_blocks": [
+      "Windows"
+    ],
+    "Decompose.representation": [
+      "Windows"
+    ],
+    "Decompose.representation_unique": [
+      "Windows"
+    ],
+    "Decompose.unique": [
+      "Windows"
+    ],
+    "Delay.H_spec": [
+      "Windows"
+    ],
+    "Delay.arbitrarily_large_ratio": [
+      "Windows"
+    ],
+    "Delay.blockers": [
+      "Windows"
+    ],
+    "Delay.bound_exists": [
+      "Windows"
+    ],
+    "Delay.delay": [
+      "Windows"
+    ],
+    "Delay.diagonal": [
+      "Windows"
+    ],
+    "Delay.extra_length": [
+      "Windows"
+    ],
+    "Delay.extra_pos": [
+      "Windows"
+    ],
+    "Delay.hitting": [
+      "Windows"
+    ],
+    "Delay.lower": [
+      "Windows"
+    ],
+    "Delay.minimum": [
+      "Windows",
+      "Enumeration",
+      "Formula",
+      "Rows",
+      "Table",
+      "Sum",
+      "Primes",
+      "Scale",
+      "Gain",
+      "Pnt",
+      "Coverage",
+      "LocalBound",
+      "Final",
+      "FourthRoot"
+    ],
+    "Delay.on_diag": [
+      "Windows"
+    ],
+    "Delay.perm": [
+      "Windows"
+    ],
+    "Delay.shapes": [
+      "Windows"
+    ],
+    "Delay.upper": [
+      "Windows"
+    ],
+    "Descents.active": [
+      "Windows"
+    ],
+    "Descents.exact": [
+      "Windows"
+    ],
+    "Descents.finite": [
+      "Windows"
+    ],
+    "Descents.least": [
+      "Windows",
+      "Enumeration",
+      "Formula",
+      "Sum",
+      "Primes"
+    ],
+    "Descents.longest": [
+      "Windows"
+    ],
+    "Descents.ordinary": [
+      "Windows"
+    ],
+    "Descents.pattern": [
+      "Windows"
+    ],
+    "Descents.sharp": [
+      "Windows"
+    ],
+    "Descents.spaced": [
+      "Windows"
+    ],
+    "Enumeration.bounds": [
+      "Enumeration"
+    ],
+    "Enumeration.cutoff_pos": [
+      "Enumeration"
+    ],
+    "Enumeration.cycles_blocks": [
+      "Enumeration"
+    ],
+    "Enumeration.cycles_congr": [
+      "Enumeration"
+    ],
+    "Enumeration.cycles_of_representation": [
+      "Enumeration"
+    ],
+    "Enumeration.enumerate_nodup": [
+      "Enumeration"
+    ],
+    "Enumeration.family_nodup": [
+      "Enumeration"
+    ],
+    "Enumeration.family_rational": [
+      "Enumeration"
+    ],
+    "Enumeration.finite_family": [
+      "Enumeration"
+    ],
+    "Enumeration.mem_accepted": [
+      "Enumeration"
+    ],
+    "Enumeration.mem_enumerate": [
+      "Enumeration"
+    ],
+    "Enumeration.mem_family": [
+      "Enumeration"
+    ],
+    "Enumeration.oneLine_eq": [
+      "Enumeration"
+    ],
+    "Enumeration.rational": [
+      "Enumeration"
+    ],
+    "Enumeration.transfer": [
+      "Enumeration"
+    ],
+    "Examples.baseline": [
+      "Enumeration"
+    ],
+    "Examples.example_alphabets": [
+      "Enumeration"
+    ],
+    "Examples.first_179": [
+      "Enumeration"
+    ],
+    "Examples.first_seven": [
+      "Enumeration"
+    ],
+    "Examples.full_identity": [
+      "Enumeration"
+    ],
+    "Examples.no_finite_queries": [
+      "Enumeration"
+    ],
+    "Examples.six": [
+      "Enumeration"
+    ],
+    "Exchange.down_exp": [
+      "LocalBound"
+    ],
+    "Exchange.log_gain": [
+      "LocalBound"
+    ],
+    "Exchange.one_step": [
+      "LocalBound"
+    ],
+    "Exchange.step": [
+      "LocalBound"
+    ],
+    "Exchange.up_exp": [
+      "LocalBound"
+    ],
+    "Exclude.assemble": [
+      "Table"
+    ],
+    "Exclude.band_spec": [
+      "Table"
+    ],
+    "Exclude.base_spec": [
+      "Table"
+    ],
+    "Exclude.branches": [
+      "Table"
+    ],
+    "Exclude.cache_eq": [
+      "Table"
+    ],
+    "Exclude.largest_bound": [
+      "Table"
+    ],
+    "Exclude.mask_spec": [
+      "Table"
+    ],
+    "Exclude.profile": [
+      "Table"
+    ],
+    "Exclude.sound": [
+      "Table"
+    ],
+    "Exclude.upper": [
+      "Table"
+    ],
+    "Factors.clear_linear": [
+      "Factors"
+    ],
+    "Factors.clear_slope": [
+      "Factors"
+    ],
+    "Factors.clear_subcritical": [
+      "Factors"
+    ],
+    "Factors.edge_form": [
+      "Factors"
+    ],
+    "Factors.eval": [
+      "Factors"
+    ],
+    "Factors.factor": [
+      "Factors"
+    ],
+    "Factors.finite": [
+      "Factors"
+    ],
+    "Factors.loop": [
+      "Factors"
+    ],
+    "Factors.loop_form": [
+      "Factors"
+    ],
+    "Factors.loops_id": [
+      "Factors"
+    ],
+    "Factors.paths": [
+      "Factors"
+    ],
+    "Factors.power": [
+      "Factors"
+    ],
+    "Factors.realized": [
+      "Factors"
+    ],
+    "Factors.rescale": [
+      "Factors"
+    ],
+    "Factors.root": [
+      "Factors"
+    ],
+    "Factors.slope_pos": [
+      "Factors"
+    ],
+    "Factors.tail": [
+      "Factors"
+    ],
+    "FiniteTests.P_spec": [
+      "Windows"
+    ],
+    "FiniteTests.enlarge": [
+      "Windows"
+    ],
+    "FiniteTests.finite_permutations": [
+      "Windows"
+    ],
+    "FiniteTests.finite_words": [
+      "Windows"
+    ],
+    "FiniteTests.good": [
+      "Windows"
+    ],
+    "FiniteTests.hit_self": [
+      "Windows"
+    ],
+    "FiniteTests.lift": [
+      "Windows"
+    ],
+    "FiniteTests.products_spec": [
+      "Windows"
+    ],
+    "FiniteTests.progression": [
+      "Windows"
+    ],
+    "FiniteTests.same": [
+      "Windows"
+    ],
+    "FiniteTests.skip": [
+      "Windows"
+    ],
+    "FiniteTests.window_word": [
+      "Windows"
+    ],
+    "FixedResidue.active": [
+      "Reduction"
+    ],
+    "FixedResidue.coincidence": [
+      "Reduction"
+    ],
+    "FixedResidue.common": [
+      "Reduction"
+    ],
+    "FixedResidue.coprime": [
+      "Reduction"
+    ],
+    "FixedResidue.decompose": [
+      "Reduction"
+    ],
+    "FixedResidue.join": [
+      "Reduction"
+    ],
+    "FixedResidue.lift": [
+      "Reduction"
+    ],
+    "FixedResidue.one_class": [
+      "Reduction"
+    ],
+    "FixedResidue.one_projection": [
+      "Reduction"
+    ],
+    "FixedResidue.positive": [
+      "Reduction"
+    ],
+    "FixedResidue.prescribe": [
+      "Reduction"
+    ],
+    "FixedResidue.protect": [
+      "Reduction"
+    ],
+    "FixedResidue.support": [
+      "Reduction"
+    ],
+    "FixedResidue.supported": [
+      "Reduction"
+    ],
+    "FixedResidue.unit": [
+      "Reduction"
+    ],
+    "Forced.char": [
+      "Windows"
+    ],
+    "Forced.forced": [
+      "Windows"
+    ],
+    "Forced.hit": [
+      "Windows"
+    ],
+    "Forced.length_hit": [
+      "Windows"
+    ],
+    "Forced.paste": [
+      "Windows"
+    ],
+    "Forced.split": [
+      "Windows"
+    ],
+    "FourthRoot.choose_ratio": [
+      "FourthRoot"
+    ],
+    "FourthRoot.explicit": [
+      "FourthRoot"
+    ],
+    "FourthRoot.limit": [
+      "FourthRoot"
+    ],
+    "FourthRoot.separation": [
+      "FourthRoot"
+    ],
+    "FullCoverage.covered": [
+      "Coverage"
+    ],
+    "FullCoverage.reduction": [
+      "Coverage"
+    ],
+    "FullCoverage.verified": [
+      "Coverage"
+    ],
+    "Gain.basic": [
+      "Gain"
+    ],
+    "Gain.conclusion": [
+      "Gain"
+    ],
+    "Gain.first": [
+      "Gain"
+    ],
+    "Gain.growth": [
+      "Gain"
+    ],
+    "Gain.positive": [
+      "Gain"
+    ],
+    "Gain.sharp": [
+      "Gain"
+    ],
+    "Growth.exponential": [
+      "Spectrum"
+    ],
+    "Growth.initial_live": [
+      "Spectrum"
+    ],
+    "Growth.least": [
+      "Spectrum"
+    ],
+    "Growth.minimum": [
+      "Spectrum"
+    ],
+    "Growth.original": [
+      "Spectrum"
+    ],
+    "Growth.positive": [
+      "Spectrum"
+    ],
+    "Growth.remaining": [
+      "Spectrum"
+    ],
+    "Growth.small": [
+      "Spectrum"
+    ],
+    "Growth.touch": [
+      "Spectrum"
+    ],
+    "Increasing.can_select": [
+      "Windows"
+    ],
+    "Increasing.capacity": [
+      "Windows"
+    ],
+    "Increasing.enough": [
+      "Windows"
+    ],
+    "Increasing.exact_window": [
+      "Windows"
+    ],
+    "Increasing.near_multiple": [
+      "Windows"
+    ],
+    "Increasing.pigeon": [
+      "Windows"
+    ],
+    "Increments.add_lower": [
+      "LocalBound"
+    ],
+    "Increments.center": [
+      "LocalBound"
+    ],
+    "Increments.change_cost": [
+      "LocalBound"
+    ],
+    "Increments.change_score": [
+      "LocalBound"
+    ],
+    "Increments.fac": [
+      "LocalBound"
+    ],
+    "Increments.mono": [
+      "LocalBound"
+    ],
+    "Increments.occurs": [
+      "LocalBound"
+    ],
+    "Increments.other": [
+      "LocalBound"
+    ],
+    "Increments.price_log": [
+      "LocalBound"
+    ],
+    "Increments.sub_upper": [
+      "LocalBound"
+    ],
+    "Increments.tied": [
+      "LocalBound"
+    ],
+    "Inputs.fewer": [
+      "Gain"
+    ],
+    "Inputs.floor_ratio": [
+      "Gain"
+    ],
+    "Inputs.log_m": [
+      "Gain"
+    ],
+    "Inputs.log_x": [
+      "Gain"
+    ],
+    "Inputs.logratio": [
+      "Gain"
+    ],
+    "Inputs.order": [
+      "Gain"
+    ],
+    "Inputs.prime_count": [
+      "Gain"
+    ],
+    "Inputs.prime_product": [
+      "Gain"
+    ],
+    "Inputs.shifted": [
+      "Gain"
+    ],
+    "Inputs.shifted_log": [
+      "Gain"
+    ],
+    "Inputs.shifted_scale": [
+      "Gain"
+    ],
+    "Inputs.small": [
+      "Gain"
+    ],
+    "Inputs.transfer": [
+      "Gain"
+    ],
+    "IntervalSieve.adjacent": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.admissible": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.alternating": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.estimate": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.exact_count": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.expand": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.expand_main": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.indicator": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.lower": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.mass_nonneg": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.narrow": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.pointwise": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.product_bounds": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.rounding": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.sieve": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.split_class": [
+      "IntervalSieve"
+    ],
+    "IntervalSieve.uniform": [
+      "IntervalSieve"
+    ],
+    "Iterated.arg": [
+      "Gain"
+    ],
+    "Iterated.large": [
+      "Gain"
+    ],
+    "Iterated.logs": [
+      "Gain"
+    ],
+    "Iterated.size": [
+      "Gain"
+    ],
+    "Iterated.substitute": [
+      "Gain"
+    ],
+    "JacobsthalGain.corollary": [
+      "Final"
+    ],
+    "JacobsthalGain.exact_cost": [
+      "Final"
+    ],
+    "JacobsthalGain.intervals": [
+      "Final"
+    ],
+    "JacobsthalGain.nearby": [
+      "Final"
+    ],
+    "JacobsthalGain.uniform_local": [
+      "Final"
+    ],
+    "Landau.g_monotone": [
+      "Windows"
+    ],
+    "Landau.g_partition": [
+      "Windows"
+    ],
+    "Landau.g_pos": [
+      "Windows"
+    ],
+    "Landau.g_spec": [
+      "Windows"
+    ],
+    "Landau.le_g": [
+      "Windows"
+    ],
+    "Landau.maximum": [
+      "Windows",
+      "Enumeration",
+      "Formula",
+      "Rows",
+      "Table",
+      "Sum",
+      "Primes",
+      "Scale",
+      "Middle",
+      "Gain",
+      "Pnt",
+      "Coverage",
+      "Order",
+      "LocalBound",
+      "Final",
+      "FourthRoot"
+    ],
+    "Landau.order_pos": [
+      "Windows"
+    ],
+    "Landau.order_spec": [
+      "Windows"
+    ],
+    "Landau.self_le_g": [
+      "Windows"
+    ],
+    "Landau.subexponential": [
+      "Windows"
+    ],
+    "Landau.unbounded_ratio": [
+      "Windows"
+    ],
+    "LargeClasses.cost": [
+      "LargeClasses"
+    ],
+    "LargeClasses.dvd": [
+      "LargeClasses"
+    ],
+    "LargeClasses.margin": [
+      "LargeClasses"
+    ],
+    "LargeClasses.mem_lost": [
+      "LargeClasses"
+    ],
+    "LargeClasses.prod_bound": [
+      "LargeClasses"
+    ],
+    "LargeClasses.survivor": [
+      "LargeClasses"
+    ],
+    "LargeClasses.thin_budget": [
+      "LargeClasses"
+    ],
+    "LargeClasses.union_bound": [
+      "LargeClasses"
+    ],
+    "Leading.edge": [
+      "Leading"
+    ],
+    "Leading.lift": [
+      "Leading"
+    ],
+    "Leading.loop": [
+      "Leading"
+    ],
+    "Leading.maximum": [
+      "Leading"
+    ],
+    "Leading.multiply": [
+      "Leading"
+    ],
+    "Leading.path_order": [
+      "Leading"
+    ],
+    "Leading.pole": [
+      "Leading"
+    ],
+    "Leading.product": [
+      "Leading"
+    ],
+    "Leading.reciprocal": [
+      "Leading"
+    ],
+    "Leading.regular": [
+      "Leading"
+    ],
+    "Limit.coprime_three": [
+      "Windows"
+    ],
+    "Limit.coprime_two": [
+      "Windows"
+    ],
+    "Limit.diverges": [
+      "Windows"
+    ],
+    "Limit.fixed_loss": [
+      "Windows"
+    ],
+    "Limit.large_multiple": [
+      "Windows"
+    ],
+    "Limit.pad": [
+      "Windows"
+    ],
+    "Limit.remove": [
+      "Windows"
+    ],
+    "Loops.absorbing_rejection": [
+      "Enumeration"
+    ],
+    "Loops.advance": [
+      "Enumeration"
+    ],
+    "Loops.closed": [
+      "Enumeration"
+    ],
+    "Loops.constant_tail": [
+      "Enumeration"
+    ],
+    "Loops.contains_empty": [
+      "Enumeration"
+    ],
+    "Loops.finite_states": [
+      "Enumeration"
+    ],
+    "Loops.inflationary": [
+      "Enumeration"
+    ],
+    "Loops.no_tail_loop": [
+      "Enumeration"
+    ],
+    "Loops.one_loop": [
+      "Enumeration"
+    ],
+    "Loops.rank_drop": [
+      "Enumeration"
+    ],
+    "Loops.reachable_no_tail_loop": [
+      "Enumeration"
+    ],
+    "Loops.recognizes": [
+      "Enumeration"
+    ],
+    "Loops.repeat_tail": [
+      "Enumeration"
+    ],
+    "Loops.start": [
+      "Enumeration"
+    ],
+    "Loops.uniform_word": [
+      "Enumeration"
+    ],
+    "Masks.branch": [
+      "Scan"
+    ],
+    "Masks.cap": [
+      "Scan"
+    ],
+    "Masks.first_cover": [
+      "Scan"
+    ],
+    "Masks.piece": [
+      "Scan"
+    ],
+    "Masks.retain": [
+      "Scan"
+    ],
+    "Masks.upper": [
+      "Scan"
+    ],
+    "Maximal.cannot_add": [
+      "Enumeration"
+    ],
+    "Maximal.data": [
+      "Enumeration"
+    ],
+    "Maximal.extend": [
+      "Enumeration"
+    ],
+    "Maximal.extend_safe": [
+      "Enumeration"
+    ],
+    "Maximal.loop_bounded": [
+      "Enumeration"
+    ],
+    "Maximal.loop_list": [
+      "Enumeration"
+    ],
+    "Maximal.loop_positive": [
+      "Enumeration"
+    ],
+    "Maximal.loop_safe": [
+      "Enumeration"
+    ],
+    "Maximal.maximal_iff": [
+      "Enumeration"
+    ],
+    "Maximal.normalized_of_max_loop": [
+      "Enumeration"
+    ],
+    "Maximal.safe_to_loop": [
+      "Enumeration"
+    ],
+    "Middle.at_scale": [
+      "Middle"
+    ],
+    "Middle.costs": [
+      "Middle"
+    ],
+    "Middle.divides": [
+      "Middle"
+    ],
+    "Middle.divides_order": [
+      "Middle"
+    ],
+    "Middle.dyadic": [
+      "Middle"
+    ],
+    "Middle.lcm": [
+      "Middle"
+    ],
+    "Middle.lower": [
+      "Middle"
+    ],
+    "Mixed.exact_chain": [
+      "Enumeration"
+    ],
+    "Mixed.not_hereditary": [
+      "Enumeration"
+    ],
+    "Mixed.unique_cuts": [
+      "Enumeration"
+    ],
+    "MixedFormula.fraction": [
+      "Formula"
+    ],
+    "MixedFormula.transfer": [
+      "Formula"
+    ],
+    "MixedFormula.two_rows": [
+      "Formula"
+    ],
+    "MixedPole.double": [
+      "Pole"
+    ],
+    "MixedPole.example_C4": [
+      "Pole"
+    ],
+    "MixedPole.root": [
+      "Pole"
+    ],
+    "MixedPole.simple": [
+      "Pole"
+    ],
+    "OMA.R_Erdos687_erdos_687_variants_fgkmt_R2.main": [
+      "Fgkmt"
+    ],
+    "OMA.coverH1": [
+      "Fgkmt"
+    ],
+    "OMA.coverH2": [
+      "Fgkmt"
+    ],
+    "OMA.coverH3": [
+      "Fgkmt"
+    ],
+    "OMA.coverH4": [
+      "Fgkmt"
+    ],
+    "OrderBounds.decreasing": [
+      "Order"
+    ],
+    "OrderBounds.entry": [
+      "Order"
+    ],
+    "OrderBounds.lower": [
+      "Order"
+    ],
+    "OrderBounds.upper": [
+      "Order"
+    ],
+    "OrderCost.bound": [
+      "Order"
+    ],
+    "OrderCost.cost_eq": [
+      "Order"
+    ],
+    "OrderCost.cost_g": [
+      "Order"
+    ],
+    "OrderCost.cost_lcm": [
+      "Order"
+    ],
+    "OrderCost.cost_le": [
+      "Order"
+    ],
+    "OrderCost.cost_one": [
+      "Order"
+    ],
+    "OrderCost.le_g_of_cost": [
+      "Order"
+    ],
+    "OrderCost.maximum": [
+      "Order"
+    ],
+    "OrderCost.part_eq": [
+      "Order"
+    ],
+    "OrderCost.part_ge": [
+      "Order"
+    ],
+    "OrderCost.prod_part": [
+      "Order"
+    ],
+    "OrderCost.sum_le_product": [
+      "Order"
+    ],
+    "Ordinary.all": [
+      "Spectrum"
+    ],
+    "Ordinary.decompose": [
+      "Spectrum"
+    ],
+    "Ordinary.diff_ordinary": [
+      "Spectrum"
+    ],
+    "Ordinary.first": [
+      "Spectrum"
+    ],
+    "Ordinary.grouped": [
+      "Spectrum"
+    ],
+    "Ordinary.no_words": [
+      "Spectrum"
+    ],
+    "Ordinary.no_zero": [
+      "Spectrum"
+    ],
+    "Ordinary.plus_series": [
+      "Spectrum"
+    ],
+    "Ordinary.plus_val": [
+      "Spectrum"
+    ],
+    "Ordinary.proper": [
+      "Spectrum"
+    ],
+    "Ordinary.proper_parts": [
+      "Spectrum"
+    ],
+    "Ordinary.shift_ordinary": [
+      "Spectrum"
+    ],
+    "Ordinary.shift_val": [
+      "Spectrum"
+    ],
+    "Ordinary.start_series": [
+      "Spectrum"
+    ],
+    "Ordinary.sum_pieces": [
+      "Spectrum"
+    ],
+    "Ordinary.val_range": [
+      "Spectrum"
+    ],
+    "Ordinary.zero_weight": [
+      "Spectrum"
+    ],
+    "Paths.Trace.conservation": [
+      "Enumeration"
+    ],
+    "Paths.Trace.no_repeat": [
+      "Enumeration"
+    ],
+    "Paths.Trace.positive": [
+      "Enumeration"
+    ],
+    "Paths.Trace.push_append": [
+      "Enumeration"
+    ],
+    "Paths.Trace.push_valid": [
+      "Enumeration"
+    ],
+    "Paths.Trace.push_word": [
+      "Enumeration"
+    ],
+    "Paths.Trace.rank_bound": [
+      "Enumeration"
+    ],
+    "Paths.Trace.visits": [
+      "Enumeration"
+    ],
+    "Paths.all_safe": [
+      "Enumeration"
+    ],
+    "Paths.coefficient_step": [
+      "Enumeration"
+    ],
+    "Paths.coefficient_stop": [
+      "Enumeration"
+    ],
+    "Paths.compress_valid": [
+      "Enumeration"
+    ],
+    "Paths.covers": [
+      "Enumeration"
+    ],
+    "Paths.decompress": [
+      "Enumeration"
+    ],
+    "Paths.edge_exists": [
+      "Enumeration"
+    ],
+    "Paths.edge_tail": [
+      "Enumeration"
+    ],
+    "Paths.endpoint": [
+      "Enumeration"
+    ],
+    "Paths.expand_nodup": [
+      "Enumeration"
+    ],
+    "Paths.expansion": [
+      "Enumeration"
+    ],
+    "Paths.finish_iff": [
+      "Enumeration"
+    ],
+    "Paths.geometric_factor": [
+      "Enumeration"
+    ],
+    "Paths.last_zero": [
+      "Enumeration"
+    ],
+    "Paths.loop_bound": [
+      "Enumeration"
+    ],
+    "Paths.loop_one": [
+      "Enumeration"
+    ],
+    "Paths.mem_exits": [
+      "Enumeration"
+    ],
+    "Paths.mem_expand": [
+      "Enumeration"
+    ],
+    "Paths.mem_labels": [
+      "Enumeration"
+    ],
+    "Paths.mem_last": [
+      "Enumeration"
+    ],
+    "Paths.mem_paths": [
+      "Enumeration"
+    ],
+    "Paths.mem_skeletons": [
+      "Enumeration"
+    ],
+    "Paths.mem_stays": [
+      "Enumeration"
+    ],
+    "Paths.path_bijection": [
+      "Enumeration"
+    ],
+    "Paths.paths_nodup": [
+      "Enumeration"
+    ],
+    "Paths.reachable": [
+      "Enumeration"
+    ],
+    "Paths.recompress": [
+      "Enumeration"
+    ],
+    "Paths.skeleton_nonzero": [
+      "Enumeration"
+    ],
+    "Paths.skeleton_witness": [
+      "Enumeration"
+    ],
+    "Paths.skeletons_nodup": [
+      "Enumeration"
+    ],
+    "Paths.stays_nodup": [
+      "Enumeration"
+    ],
+    "Paths.tail_dichotomy": [
+      "Enumeration"
+    ],
+    "Paths.unique": [
+      "Enumeration"
+    ],
+    "Paths.words_nodup": [
+      "Enumeration"
+    ],
+    "PowerTests.compress": [
+      "Windows"
+    ],
+    "PowerTests.diverges": [
+      "Windows"
+    ],
+    "PowerTests.quartic": [
+      "Windows"
+    ],
+    "PowersGF.commute": [
+      "Sum"
+    ],
+    "PowersGF.formula": [
+      "Sum"
+    ],
+    "PowersGF.fraction": [
+      "Sum"
+    ],
+    "PowersGF.injective": [
+      "Sum"
+    ],
+    "PowersGF.realization": [
+      "Sum"
+    ],
+    "PowersGF.recurrence": [
+      "Sum"
+    ],
+    "PowersGF.transfer": [
+      "Sum"
+    ],
+    "PrefixScan.advance": [
+      "Scan"
+    ],
+    "PrefixScan.correct": [
+      "Scan"
+    ],
+    "PrefixScan.cut_iff": [
+      "Scan"
+    ],
+    "PrefixScan.discard": [
+      "Scan"
+    ],
+    "PrefixScan.exists_furthest": [
+      "Scan"
+    ],
+    "PrimeBudget.budget": [
+      "PrimeBudget"
+    ],
+    "PrimeBudget.combine": [
+      "PrimeBudget"
+    ],
+    "PrimeBudget.counting": [
+      "PrimeBudget"
+    ],
+    "PrimeBudget.depth": [
+      "PrimeBudget"
+    ],
+    "PrimeBudget.enlarge": [
+      "PrimeBudget"
+    ],
+    "PrimeBudget.four": [
+      "PrimeBudget"
+    ],
+    "PrimeBudget.modulus": [
+      "PrimeBudget"
+    ],
+    "PrimeBudget.power": [
+      "PrimeBudget"
+    ],
+    "PrimeBudget.select": [
+      "PrimeBudget"
+    ],
+    "PrimeBudget.sizes": [
+      "PrimeBudget"
+    ],
+    "PrimeError.bound": [
+      "Short"
+    ],
+    "PrimeInputs.full": [
+      "Gain"
+    ],
+    "PrimeInputs.number": [
+      "Gain"
+    ],
+    "PrimeInputs.pnt": [
+      "Gain"
+    ],
+    "PrimeInputs.prime": [
+      "Gain"
+    ],
+    "PrimeInputs.primes_eq": [
+      "Gain"
+    ],
+    "PrimeInputs.run": [
+      "Gain"
+    ],
+    "PrimeInputs.theta": [
+      "Gain"
+    ],
+    "PrimeMass.count_small": [
+      "Order"
+    ],
+    "PrimeMass.error_limit": [
+      "Order"
+    ],
+    "PrimeMass.estimate": [
+      "Order"
+    ],
+    "PrimeMass.limit": [
+      "Order"
+    ],
+    "PrimeMass.partial_sum": [
+      "Order"
+    ],
+    "PrimeMass.triangle": [
+      "Order"
+    ],
+    "PrimeMass.weighted_limit": [
+      "Order"
+    ],
+    "Primorial.baseline": [
+      "Primes"
+    ],
+    "Primorial.coprime": [
+      "Primes"
+    ],
+    "Primorial.crt": [
+      "Primes"
+    ],
+    "Primorial.gain": [
+      "Primes"
+    ],
+    "Primorial.least": [
+      "Primes",
+      "Gain",
+      "Pnt",
+      "Coverage",
+      "LocalBound",
+      "Final"
+    ],
+    "Primorial.longest": [
+      "Primes"
+    ],
+    "Primorial.mem": [
+      "Primes"
+    ],
+    "Primorial.translate": [
+      "Primes"
+    ],
+    "Primorial.unique": [
+      "Primes"
+    ],
+    "Profiles.canonical": [
+      "Rows"
+    ],
+    "Profiles.certified": [
+      "Rows"
+    ],
+    "Profiles.contains": [
+      "Rows"
+    ],
+    "Profiles.order_perm": [
+      "Rows"
+    ],
+    "Quantitative.fixed_loss": [
+      "Windows"
+    ],
+    "Quantitative.large_multiple": [
+      "Windows"
+    ],
+    "Quantitative.power_below": [
+      "Windows"
+    ],
+    "Quantitative.quartic": [
+      "Windows"
+    ],
+    "Quantitative.trim_power": [
+      "Windows"
+    ],
+    "Rates.disk": [
+      "Rates"
+    ],
+    "Rates.increasing": [
+      "Rates"
+    ],
+    "Rates.order": [
+      "Rates"
+    ],
+    "Rates.root": [
+      "Rates"
+    ],
+    "Rates.simple": [
+      "Rates"
+    ],
+    "Rates.strict": [
+      "Rates"
+    ],
+    "Realize.Gaps.letters": [
+      "Enumeration"
+    ],
+    "Realize.Gaps.positive": [
+      "Enumeration"
+    ],
+    "Realize.Gaps.statistic": [
+      "Enumeration"
+    ],
+    "Realize.Gaps.weights": [
+      "Enumeration"
+    ],
+    "Realize.count_congr": [
+      "Enumeration"
+    ],
+    "Realize.count_cons": [
+      "Enumeration"
+    ],
+    "Realize.count_zero": [
+      "Enumeration"
+    ],
+    "Realize.effective": [
+      "Enumeration"
+    ],
+    "Realize.factorization": [
+      "Enumeration"
+    ],
+    "Realize.family_iff": [
+      "Enumeration"
+    ],
+    "Realize.gaps_count": [
+      "Enumeration"
+    ],
+    "Realize.gaps_mem": [
+      "Enumeration"
+    ],
+    "Realize.gaps_nodup": [
+      "Enumeration"
+    ],
+    "Realize.maximal_iff": [
+      "Enumeration"
+    ],
+    "Realize.maximal_safe": [
+      "Enumeration"
+    ],
+    "Realize.one": [
+      "Enumeration"
+    ],
+    "Realize.parse_spec": [
+      "Enumeration"
+    ],
+    "Realize.parse_word": [
+      "Enumeration"
+    ],
+    "Realize.realize": [
+      "Enumeration"
+    ],
+    "Realize.recognizes": [
+      "Enumeration"
+    ],
+    "Realize.repeated_hit": [
+      "Enumeration"
+    ],
+    "Realize.repeated_iff": [
+      "Enumeration"
+    ],
+    "Realize.repeated_valid": [
+      "Enumeration"
+    ],
+    "Realize.safe_iff": [
+      "Enumeration"
+    ],
+    "Realize.spectrum": [
+      "Enumeration"
+    ],
+    "Realize.uniform": [
+      "Enumeration"
+    ],
+    "Realize.word_parse": [
+      "Enumeration"
+    ],
+    "RealizePole.all_orders": [
+      "Series"
+    ],
+    "RealizePole.analytic": [
+      "Series"
+    ],
+    "RealizePole.orderJ": [
+      "Series"
+    ],
+    "Rigid.force": [
+      "Windows"
+    ],
+    "Rigid.full": [
+      "Windows"
+    ],
+    "Rigid.split": [
+      "Windows"
+    ],
+    "Rigid.valid": [
+      "Windows"
+    ],
+    "Routes.advance": [
+      "Spectrum"
+    ],
+    "Routes.dead": [
+      "Spectrum"
+    ],
+    "Routes.decompose": [
+      "Spectrum"
+    ],
+    "Routes.edge_form": [
+      "Spectrum"
+    ],
+    "Routes.labels": [
+      "Spectrum"
+    ],
+    "Routes.maximum": [
+      "Spectrum"
+    ],
+    "Routes.mem": [
+      "Spectrum"
+    ],
+    "Routes.one": [
+      "Spectrum"
+    ],
+    "Routes.one_sum": [
+      "Spectrum"
+    ],
+    "Routes.path_bound": [
+      "Spectrum"
+    ],
+    "Routes.state": [
+      "Spectrum"
+    ],
+    "Rows.bounds1": [
+      "Rows"
+    ],
+    "Rows.bounds10": [
+      "Rows"
+    ],
+    "Rows.bounds11": [
+      "Rows"
+    ],
+    "Rows.bounds12": [
+      "Rows"
+    ],
+    "Rows.bounds13": [
+      "Rows"
+    ],
+    "Rows.bounds14": [
+      "Rows"
+    ],
+    "Rows.bounds15": [
+      "Rows"
+    ],
+    "Rows.bounds2": [
+      "Rows"
+    ],
+    "Rows.bounds3": [
+      "Rows"
+    ],
+    "Rows.bounds4": [
+      "Rows"
+    ],
+    "Rows.bounds5": [
+      "Rows"
+    ],
+    "Rows.bounds6": [
+      "Rows"
+    ],
+    "Rows.bounds7": [
+      "Rows"
+    ],
+    "Rows.bounds8": [
+      "Rows"
+    ],
+    "Rows.bounds9": [
+      "Rows"
+    ],
+    "ScanCheck.best_spec": [
+      "Rows"
+    ],
+    "ScanCheck.cut_test": [
+      "Rows"
+    ],
+    "ScanCheck.exact_fit": [
+      "Rows"
+    ],
+    "ScanCheck.longest": [
+      "Rows"
+    ],
+    "ScanCheck.lower": [
+      "Rows"
+    ],
+    "ScanCheck.perm_spec": [
+      "Rows"
+    ],
+    "ScanCheck.run_spec": [
+      "Rows"
+    ],
+    "Series.commute": [
+      "Enumeration"
+    ],
+    "Series.count_system": [
+      "Enumeration"
+    ],
+    "Series.first_part": [
+      "Enumeration"
+    ],
+    "Series.geometric": [
+      "Enumeration"
+    ],
+    "Series.mem_words": [
+      "Enumeration"
+    ],
+    "Series.normal_injective": [
+      "Enumeration"
+    ],
+    "Series.rational": [
+      "Enumeration"
+    ],
+    "Series.system_rational": [
+      "Enumeration"
+    ],
+    "Series.system_unique": [
+      "Enumeration"
+    ],
+    "Series.words_nodup": [
+      "Enumeration"
+    ],
+    "Shape.Clear.mul": [
+      "Factors"
+    ],
+    "Shape.Clear.ne": [
+      "Factors"
+    ],
+    "Shape.Clear.one": [
+      "Factors"
+    ],
+    "Shape.add": [
+      "Factors"
+    ],
+    "Shape.eventually_poly": [
+      "Factors"
+    ],
+    "Shape.finite": [
+      "Factors"
+    ],
+    "Shape.growth": [
+      "Factors"
+    ],
+    "Shape.multiply": [
+      "Factors"
+    ],
+    "Shape.poly": [
+      "Factors"
+    ],
+    "Shape.product": [
+      "Factors"
+    ],
+    "Shape.sum": [
+      "Factors"
+    ],
+    "Shape.sum_high": [
+      "Factors"
+    ],
+    "ShortLive.stock": [
+      "Short"
+    ],
+    "ShortPrimes.interval": [
+      "Short"
+    ],
+    "ShortPrimes.slow": [
+      "Short"
+    ],
+    "ShortPrimes.supply": [
+      "Short"
+    ],
+    "ShortPrimes.theta_estimate": [
+      "Short"
+    ],
+    "ShortPrimes.uniform": [
+      "Short"
+    ],
+    "Sieve.centered": [
+      "Windows"
+    ],
+    "Sieve.common_projection": [
+      "Windows"
+    ],
+    "Sieve.next_digit": [
+      "Windows"
+    ],
+    "Sieve.pullback": [
+      "Windows"
+    ],
+    "Sieve.reduce_modulus": [
+      "Windows"
+    ],
+    "Sieve.shift": [
+      "Windows"
+    ],
+    "SignedWindow.first": [
+      "Signed"
+    ],
+    "SignedWindow.pack": [
+      "Signed"
+    ],
+    "SignedWindow.packet_spec": [
+      "Signed"
+    ],
+    "SignedWindow.reduce": [
+      "Signed"
+    ],
+    "Single.cmp": [
+      "Windows"
+    ],
+    "Single.cut": [
+      "Windows"
+    ],
+    "Single.fit": [
+      "Windows"
+    ],
+    "Single.formula": [
+      "Windows"
+    ],
+    "Single.single": [
+      "Windows"
+    ],
+    "Single.space": [
+      "Windows"
+    ],
+    "Spectrum.Test.eventual": [
+      "Enumeration"
+    ],
+    "Spectrum.Test.normalize_pass": [
+      "Enumeration"
+    ],
+    "Spectrum.Test.normalize_valid": [
+      "Enumeration"
+    ],
+    "Spectrum.Test.pass_iff": [
+      "Enumeration"
+    ],
+    "Spectrum.canonical_essential": [
+      "Enumeration"
+    ],
+    "Spectrum.canonical_representation": [
+      "Enumeration"
+    ],
+    "Spectrum.characterization": [
+      "Enumeration"
+    ],
+    "Spectrum.check_correct": [
+      "Enumeration"
+    ],
+    "Spectrum.common_divisor_closure": [
+      "Enumeration"
+    ],
+    "Spectrum.counterexample": [
+      "Enumeration"
+    ],
+    "Spectrum.criterion_of_represents": [
+      "Enumeration"
+    ],
+    "Spectrum.cutoff": [
+      "Enumeration"
+    ],
+    "Spectrum.cutoff_original": [
+      "Enumeration"
+    ],
+    "Spectrum.divisor_closed": [
+      "Enumeration"
+    ],
+    "Spectrum.dvd_period": [
+      "Enumeration"
+    ],
+    "Spectrum.essential": [
+      "Enumeration"
+    ],
+    "Spectrum.includes_one": [
+      "Enumeration"
+    ],
+    "Spectrum.lcm_closure": [
+      "Enumeration"
+    ],
+    "Spectrum.normalized_characterization": [
+      "Enumeration"
+    ],
+    "Spectrum.normalized_of_criterion": [
+      "Enumeration"
+    ],
+    "Spectrum.obstruction_closed": [
+      "Enumeration"
+    ],
+    "Spectrum.obstruction_data": [
+      "Enumeration"
+    ],
+    "Spectrum.obstruction_impossible": [
+      "Enumeration"
+    ],
+    "Spectrum.passes_outside": [
+      "Enumeration"
+    ],
+    "Spectrum.period_pos": [
+      "Enumeration"
+    ],
+    "Spectrum.tighten": [
+      "Enumeration"
+    ],
+    "SpectrumLimit.arbitrary": [
+      "Spectrum"
+    ],
+    "SpectrumLimit.maximal": [
+      "Spectrum"
+    ],
+    "SpectrumLimit.necessary": [
+      "Spectrum"
+    ],
+    "SpectrumLimit.no_exp": [
+      "Spectrum"
+    ],
+    "SpectrumLimit.rate": [
+      "Spectrum"
+    ],
+    "SpectrumLimit.spectrum": [
+      "Spectrum"
+    ],
+    "TableOne.candidates": [
+      "Table"
+    ],
+    "TableOne.row1": [
+      "Table"
+    ],
+    "TableOne.row10": [
+      "Table"
+    ],
+    "TableOne.row11": [
+      "Table"
+    ],
+    "TableOne.row12": [
+      "Table"
+    ],
+    "TableOne.row13": [
+      "Table"
+    ],
+    "TableOne.row14": [
+      "Table"
+    ],
+    "TableOne.row15": [
+      "Table"
+    ],
+    "TableOne.row2": [
+      "Table"
+    ],
+    "TableOne.row3": [
+      "Table"
+    ],
+    "TableOne.row4": [
+      "Table"
+    ],
+    "TableOne.row5": [
+      "Table"
+    ],
+    "TableOne.row6": [
+      "Table"
+    ],
+    "TableOne.row7": [
+      "Table"
+    ],
+    "TableOne.row8": [
+      "Table"
+    ],
+    "TableOne.row9": [
+      "Table"
+    ],
+    "Threshold.logs": [
+      "LocalBound"
+    ],
+    "Threshold.lower_root": [
+      "LocalBound"
+    ],
+    "Threshold.upper_root": [
+      "LocalBound"
+    ],
+    "Transfer.asymptotic": [
+      "Transfer"
+    ],
+    "Transfer.contract": [
+      "Transfer"
+    ],
+    "Transfer.degree_bound": [
+      "Transfer"
+    ],
+    "Transfer.divide": [
+      "Transfer"
+    ],
+    "Transfer.embed_run": [
+      "Windows"
+    ],
+    "Transfer.eventual": [
+      "Transfer"
+    ],
+    "Transfer.example_1308": [
+      "Windows"
+    ],
+    "Transfer.linear": [
+      "Transfer"
+    ],
+    "Transfer.lower": [
+      "Windows"
+    ],
+    "Transfer.ordinary": [
+      "Windows"
+    ],
+    "Transfer.polynomial": [
+      "Transfer"
+    ],
+    "Transfer.precise": [
+      "Transfer"
+    ],
+    "Transfer.prime_window": [
+      "Windows"
+    ],
+    "Transfer.split_order": [
+      "Windows"
+    ],
+    "Transfer.top_coeff": [
+      "Transfer"
+    ],
+    "Transfer.translated": [
+      "Windows"
+    ],
+    "Unity.affine": [
+      "Unity"
+    ],
+    "Unity.coefficients": [
+      "Unity"
+    ],
+    "Unity.collect": [
+      "Unity"
+    ],
+    "Unity.constant": [
+      "Unity"
+    ],
+    "Unity.detects": [
+      "Unity"
+    ],
+    "Unity.difference": [
+      "Unity"
+    ],
+    "Unity.expand": [
+      "Unity"
+    ],
+    "Unity.multiply": [
+      "Unity"
+    ],
+    "Unity.phase": [
+      "Unity"
+    ],
+    "Unity.powers": [
+      "Unity"
+    ],
+    "Unity.primitive": [
+      "Unity"
+    ],
+    "Unity.shift": [
+      "Unity"
+    ],
+    "Window.affine": [
+      "Windows"
+    ],
+    "Window.first": [
+      "Windows"
+    ],
+    "Window.progression": [
+      "Windows"
+    ],
+    "WindowEstimate.comparison": [
+      "Scale"
+    ],
+    "WindowEstimate.least": [
+      "Scale"
+    ],
+    "WindowEstimate.logarithms": [
+      "Scale"
+    ],
+    "WindowEstimate.lower": [
+      "Scale"
+    ],
+    "WindowEstimate.primorial": [
+      "Scale"
+    ],
+    "WindowEstimate.theta": [
+      "Scale"
+    ],
+    "WindowEstimate.upper": [
+      "Scale"
+    ]
+  },
+  "checks": {
+    "Windows": {
+      "commit": "b7bf5956d798641e07c0a69898af456dd721f67c",
+      "config": "checks/Windows.json",
+      "count": 127,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51890916234",
+      "report_sha256": "6cfbdbacb508d3d2d04a48d91a06f77d833a580c9c125c7de501dfedb591ba90",
+      "status": "pass",
+      "warnings": [
+        "configured Challenge source exceeds the preferred 32 KiB / 300-line review surface"
+      ]
+    },
+    "Enumeration": {
+      "commit": "b7bf5956d798641e07c0a69898af456dd721f67c",
+      "config": "checks/Enumeration.json",
+      "count": 182,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51890922192",
+      "report_sha256": "44df717ea36bcc8fab8d72d564f3097aa56086d64f94129d66272b2fe2914e3a",
+      "status": "pass",
+      "warnings": [
+        "configured Challenge source exceeds the preferred 32 KiB / 300-line review surface"
+      ]
+    },
+    "Formula": {
+      "commit": "9affce1562746ae422f3264e330c152f474997d5",
+      "config": "checks/Formula.json",
+      "count": 6,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51892445793",
+      "report_sha256": "e27d9424b2064ed4250b8c0acbc9c8edd9cab010fc9778c3418f71f7a2a0a7fc",
+      "status": "pass",
+      "warnings": [
+        "configured Challenge source exceeds the preferred 32 KiB / 300-line review surface"
+      ]
+    },
+    "Pole": {
+      "commit": "9affce1562746ae422f3264e330c152f474997d5",
+      "config": "Analytic/comparator.json",
+      "count": 4,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51892450122",
+      "report_sha256": "17a93be9749a1b747bf7bbcbe72557d3d6341884543feb7eb13f3ad1970a027c",
+      "status": "pass",
+      "warnings": []
+    },
+    "Scan": {
+      "commit": "75ee9beefc1862f56b997dbe54701300f74ca4cd",
+      "config": "checks/Scan.json",
+      "count": 11,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51893171007",
+      "report_sha256": "f01f3f7b14b77594703ad72efb242e61eaf1d5b4f4f07903852b0b4139c32700",
+      "status": "pass",
+      "warnings": []
+    },
+    "Rates": {
+      "commit": "6ac2770e0a968d3704609a95810cef699b7af377",
+      "config": "Analytic/rates.json",
+      "count": 6,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51893689296",
+      "report_sha256": "27b4c77928f9f063f884c729868a1afb3f4c92508230bed0d96cac8b93bdfe05",
+      "status": "pass",
+      "warnings": []
+    },
+    "Rows": {
+      "commit": "c3289661fed9d6257af5acd24e76c69b98a6dd3e",
+      "config": "checks/Rows.json",
+      "count": 43,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51898619194",
+      "report_sha256": "215faf0f041c399bd6e4b803ccc262b5ecc21801a5c2fed3a5ed4dc43b3cccd1",
+      "status": "pass",
+      "warnings": []
+    },
+    "Table": {
+      "commit": "b3004922804235f4eefc7153ec3cc645cce16b25",
+      "config": "checks/Table.json",
+      "count": 28,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51900140791",
+      "report_sha256": "791f1be8ee930736650986be400b9f6344b25fee4447fbbd88706597cd4936da",
+      "status": "pass",
+      "warnings": []
+    },
+    "Sum": {
+      "commit": "86cee7b854b132ca0fbee83dff40b05173d43c0e",
+      "config": "checks/Sum.json",
+      "count": 10,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51901553841",
+      "report_sha256": "4a2041c22e7abd7f3d1ed5b0cc7d3944fbd08fc12415e1a531cd402c5409dd6a",
+      "status": "pass",
+      "warnings": [
+        "configured Challenge source exceeds the preferred 32 KiB / 300-line review surface"
+      ]
+    },
+    "Series": {
+      "commit": "256ac969ad17b211992614fdb6f33a6cb9e47ef5",
+      "config": "Analytic/series.json",
+      "count": 3,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51900445467",
+      "report_sha256": "ef257d67fb39895c3724160225e652bcff66df5f16e31132ad2277ca2c5e939f",
+      "status": "pass",
+      "warnings": []
+    },
+    "Primes": {
+      "commit": "88360af2ba5a34167a9eb9c2f53ee3601d29bd53",
+      "config": "checks/Primes.json",
+      "count": 12,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51902375444",
+      "report_sha256": "515da8b3860659257c7016f7bec9d0660b75b486536ea21f87a73beb2d4ecdad",
+      "status": "pass",
+      "warnings": [
+        "configured Challenge source exceeds the preferred 32 KiB / 300-line review surface"
+      ]
+    },
+    "Benefit": {
+      "commit": "88360af2ba5a34167a9eb9c2f53ee3601d29bd53",
+      "config": "Analytic/benefit.json",
+      "count": 5,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51902380011",
+      "report_sha256": "a252be7569534899cf57ce72cfd5b3330410559694a8e39bb9d1736ef96f74b2",
+      "status": "pass",
+      "warnings": []
+    },
+    "IntervalSieve": {
+      "commit": "4bd73a61d701ec72fe460e63159ae5e91c103929",
+      "config": "Analytic/interval.json",
+      "count": 17,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51903015952",
+      "report_sha256": "95d39c481495d867610f32bf4a2e4e2ea054f06ab1f6935273b25c563297f9fa",
+      "status": "pass",
+      "warnings": []
+    },
+    "LargeClasses": {
+      "commit": "2280d1aed82892312e9018e1d2b27575d9e3d04e",
+      "config": "Analytic/large.json",
+      "count": 8,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51904047394",
+      "report_sha256": "1c39cad846b4b7bf478e41bf468ef138fa10080eb6a3a4279424e3e0373078a7",
+      "status": "pass",
+      "warnings": []
+    },
+    "PrimeBudget": {
+      "commit": "f10330b287068c6e47d54397cc42d332e26e3cea",
+      "config": "Analytic/budget.json",
+      "count": 10,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51904156162",
+      "report_sha256": "248bc458b77d9ad90b7a2fbcbdf857f287c0dfab218592cd88fe62844efe9817",
+      "status": "pass",
+      "warnings": []
+    },
+    "Scale": {
+      "commit": "1e1acb6b0b751dacceb7610fcfdd6174fcccc9c6",
+      "config": "Analytic/scale.json",
+      "count": 9,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51906106517",
+      "report_sha256": "6aede54ced83db6384726b5a5e3def29a2c96f8a4c1ca3ffa96be49d7f28bdb1",
+      "status": "pass",
+      "warnings": []
+    },
+    "Reduction": {
+      "commit": "1e1acb6b0b751dacceb7610fcfdd6174fcccc9c6",
+      "config": "Analytic/reduction.json",
+      "count": 29,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51906110493",
+      "report_sha256": "6e31b7e9e2afb4414c70c22c9bf05fee69a0539322c67a56693f80f4fbb61d72",
+      "status": "pass",
+      "warnings": []
+    },
+    "Middle": {
+      "commit": "0f4e58273e90055dc9332329774b3ae98c93e309",
+      "config": "Analytic/middle.json",
+      "count": 8,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51906373571",
+      "report_sha256": "8abc6dbf8c883844d3039168c626b4018642dfe93621d0c9ddb375eac7746a10",
+      "status": "pass",
+      "warnings": []
+    },
+    "Signed": {
+      "commit": "6b277808fc681366f0cabab5df2697a5cffc6794",
+      "config": "Analytic/signed.json",
+      "count": 4,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51906860736",
+      "report_sha256": "a9414eb1ad1f9caf89e0f66376876b7b7b8bf6cf9205cb441f4f43f5ccc04308",
+      "status": "pass",
+      "warnings": []
+    },
+    "Leading": {
+      "commit": "8dc282ff139d8cc2536ab0d9322c2208c1541585",
+      "config": "Analytic/leading.json",
+      "count": 10,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51908305290",
+      "report_sha256": "87dbbc9d0d359a89b54ebb7a3f638cca31c81b6e6ce32fd33e66ddb979a889f5",
+      "status": "pass",
+      "warnings": []
+    },
+    "Transfer": {
+      "commit": "8dc282ff139d8cc2536ab0d9322c2208c1541585",
+      "config": "Analytic/transfer.json",
+      "count": 9,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51908309323",
+      "report_sha256": "708013b67ef6b6aa38fef0b1006911e4f761a51d8fcdbed508465d4469f7a0be",
+      "status": "pass",
+      "warnings": []
+    },
+    "Factors": {
+      "commit": "3a6fd832f3d9ce6117d0d18d3ddbc4c7fa27d6a5",
+      "config": "Analytic/factors.json",
+      "count": 29,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51908981240",
+      "report_sha256": "7f34cf6294529a8a1c104353bbf8e721554c95064fdb01ab42c306bf8b7723d1",
+      "status": "pass",
+      "warnings": []
+    },
+    "Spectrum": {
+      "commit": "abd88884884df00120e5dffc08c42ed6766fc594",
+      "config": "Analytic/spectrum.json",
+      "count": 51,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51911102408",
+      "report_sha256": "d4bf31c73304d8d17b08de38e93399481d6f2f807b06ccc34b582e84b287e297",
+      "status": "pass",
+      "warnings": [
+        "configured Challenge source exceeds the preferred 32 KiB / 300-line review surface"
+      ]
+    },
+    "Gain": {
+      "commit": "8d40a9ca0c4991353c70c043715eec133fdab0cb",
+      "config": "Analytic/gain.json",
+      "count": 34,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51912314662",
+      "report_sha256": "b92dee3fda5acbccea3031ee13dea974560b86016121a2a812d869640009be33",
+      "status": "pass",
+      "warnings": []
+    },
+    "Pnt": {
+      "commit": "6f4badea3a17e4c6595aad2d6ab8a27649ba813c",
+      "config": "Analytic/pnt.json",
+      "count": 7,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51913363346",
+      "report_sha256": "abc7e4ce4b46dcebfdc0922acf0ddf1a9ba6d579205c4cce02309dc0fd19143b",
+      "status": "pass",
+      "warnings": []
+    },
+    "Coverage": {
+      "commit": "33cb711b9e7c9d6515d9ae8b4af2a7de9b8f7d65",
+      "config": "Analytic/coverage.json",
+      "count": 6,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51916222986",
+      "report_sha256": "8dc75ea35d382076bfae0f52362f550164bab5416ceb608fd874745e69d80ece",
+      "status": "pass",
+      "warnings": []
+    },
+    "Fgkmt": {
+      "commit": "33cb711b9e7c9d6515d9ae8b4af2a7de9b8f7d65",
+      "config": "Analytic/fgkmt.json",
+      "count": 5,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51916227819",
+      "report_sha256": "77e557229894babb8acab3df614af3875cd5b92532cae613d08719798e58fc9b",
+      "status": "pass",
+      "warnings": []
+    },
+    "Order": {
+      "commit": "fe52bf4de4ade3c95d3585ad26798e6235b6330a",
+      "config": "Analytic/order.json",
+      "count": 35,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51916716501",
+      "report_sha256": "990a9a4a8b6fe94391085a3fe7bb159de114dbb125732dde2178c3b1a0509e1f",
+      "status": "pass",
+      "warnings": []
+    },
+    "Short": {
+      "commit": "d4efa7a656c651054c0901d344b34f57a5c15124",
+      "config": "Analytic/short.json",
+      "count": 7,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51921259725",
+      "report_sha256": "01a8cf6b4cb5d7ed63ceab11cfd8a0b98ff97c6693cb477ac8f025e06cb5bb7f",
+      "status": "pass",
+      "warnings": []
+    },
+    "LocalBound": {
+      "commit": "eee63242fd3ed746234c4238487241d7dd471ec7",
+      "config": "Analytic/localbound.json",
+      "count": 40,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51921306077",
+      "report_sha256": "144da981f875c4419dfcde170872619e25c1236b53fcd59b797bdfb933dbbac7",
+      "status": "pass",
+      "warnings": []
+    },
+    "Final": {
+      "commit": "eee63242fd3ed746234c4238487241d7dd471ec7",
+      "config": "Analytic/final.json",
+      "count": 13,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51921311156",
+      "report_sha256": "489741343d5c451782dec48ee3253bd93df9b62f50d18eafb07e3b20d6c8b229",
+      "status": "pass",
+      "warnings": []
+    },
+    "Unity": {
+      "commit": "9de08f5c5738a2dfa536861d432d7d985badaa9e",
+      "config": "Analytic/unity.json",
+      "count": 12,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51921862351",
+      "report_sha256": "225accebaf95f721ce134a2c9ef4cafcaf8083fbbe57c9295bc4b5136a1195bc",
+      "status": "pass",
+      "warnings": []
+    },
+    "Afterword": {
+      "commit": "db97c56a9d430e8e0f3e4f5334f0476fc67907c7",
+      "config": "Analytic/afterword.json",
+      "count": 3,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51922290329",
+      "report_sha256": "d3d3d238b2dedf45e7ee66b113dabb967be0b6096526b761fad443303f6e6701",
+      "status": "pass",
+      "warnings": []
+    },
+    "Batches": {
+      "commit": "8bc22cb9c1f984e91970433cd54c48a9cc119c2c",
+      "config": "Analytic/batches.json",
+      "count": 5,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51922539134",
+      "report_sha256": "de320c2cda820912d19619ec03c3eceb862b370cf4bc8cf22d0d5f71d7861576",
+      "status": "pass",
+      "warnings": []
+    },
+    "FourthRoot": {
+      "commit": "e3d2e11a7bb84d0001f996a8c5145616e4e58f74",
+      "config": "Analytic/fourthroot.json",
+      "count": 6,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51922915711",
+      "report_sha256": "bc7ae8a7af7a5dfd0047bd510293e7006f52f03df25c3a402f97265f5c674a33",
+      "status": "pass",
+      "warnings": []
+    }
+  },
+  "groups": [
+    {
+      "section": "§1, opening example",
+      "lines": [
+        [
+          57,
+          62
+        ]
+      ],
+      "statements": {
+        "Examples.six": [
+          "Enumeration"
+        ],
+        "Examples.first_seven": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Lemma 2.1",
+      "lines": [
+        [
+          65,
+          67
+        ],
+        [
+          133,
+          157
+        ],
+        [
+          864,
+          867
+        ]
+      ],
+      "statements": {
+        "Decompose.representation": [
+          "Windows"
+        ],
+        "Decompose.converse": [
+          "Windows"
+        ],
+        "Decompose.unique": [
+          "Windows"
+        ],
+        "Decompose.power_blocks": [
+          "Windows"
+        ],
+        "Enumeration.cycles_of_representation": [
+          "Enumeration"
+        ],
+        "Batches.cycle": [
+          "Batches"
+        ]
+      }
+    },
+    {
+      "section": "(1)–(3), block selection",
+      "lines": [
+        [
+          145,
+          147
+        ],
+        [
+          159,
+          173
+        ]
+      ],
+      "statements": {
+        "Single.formula": [
+          "Windows"
+        ],
+        "Single.cut": [
+          "Windows"
+        ],
+        "Single.cmp": [
+          "Windows"
+        ],
+        "Single.fit": [
+          "Windows"
+        ],
+        "Assign.split_cross": [
+          "Windows"
+        ],
+        "Assign.assemble": [
+          "Windows"
+        ],
+        "Assign.split_join": [
+          "Windows"
+        ],
+        "Single.single": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Theorem 2.2, positive direction",
+      "lines": [
+        [
+          175,
+          186
+        ],
+        [
+          215,
+          224
+        ]
+      ],
+      "statements": {
+        "FiniteTests.enlarge": [
+          "Windows"
+        ],
+        "FiniteTests.lift": [
+          "Windows"
+        ],
+        "FiniteTests.finite_permutations": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Theorem 2.2, negative direction",
+      "lines": [
+        [
+          175,
+          186
+        ],
+        [
+          226,
+          248
+        ]
+      ],
+      "statements": {
+        "Boundary.power_eq_turn": [
+          "Windows"
+        ],
+        "Boundary.firstHit_4132": [
+          "Windows"
+        ],
+        "Boundary.no_finite_tests_4132": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Lemma 2.3",
+      "lines": [
+        [
+          188,
+          213
+        ]
+      ],
+      "statements": {
+        "Compact.finite_tests": [
+          "Windows"
+        ],
+        "Compact.finite_subfamily": [
+          "Windows"
+        ],
+        "Compact.finite_avoidance": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Theorem 3.1",
+      "lines": [
+        [
+          250,
+          260
+        ],
+        [
+          269,
+          272
+        ],
+        [
+          299,
+          309
+        ]
+      ],
+      "statements": {
+        "Assign.assignment": [
+          "Windows"
+        ],
+        "FiniteTests.P_spec": [
+          "Windows"
+        ],
+        "FiniteTests.window_word": [
+          "Windows"
+        ],
+        "FiniteTests.progression": [
+          "Windows"
+        ],
+        "Batches.entries": [
+          "Batches"
+        ],
+        "Batches.finite_union": [
+          "Batches"
+        ],
+        "Batches.split": [
+          "Batches"
+        ],
+        "Batches.periodic": [
+          "Batches"
+        ]
+      }
+    },
+    {
+      "section": "§3, membership queries",
+      "lines": [
+        [
+          262,
+          267
+        ]
+      ],
+      "statements": {
+        "Examples.no_finite_queries": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Lemma 3.2",
+      "lines": [
+        [
+          274,
+          297
+        ]
+      ],
+      "statements": {
+        "Window.affine": [
+          "Windows"
+        ],
+        "Window.progression": [
+          "Windows"
+        ],
+        "Unity.primitive": [
+          "Unity"
+        ],
+        "Unity.phase": [
+          "Unity"
+        ],
+        "Unity.detects": [
+          "Unity"
+        ],
+        "Unity.collect": [
+          "Unity"
+        ],
+        "Unity.constant": [
+          "Unity"
+        ],
+        "Unity.shift": [
+          "Unity"
+        ],
+        "Unity.difference": [
+          "Unity"
+        ],
+        "Unity.powers": [
+          "Unity"
+        ],
+        "Unity.multiply": [
+          "Unity"
+        ],
+        "Unity.expand": [
+          "Unity"
+        ],
+        "Unity.coefficients": [
+          "Unity"
+        ],
+        "Unity.affine": [
+          "Unity"
+        ]
+      }
+    },
+    {
+      "section": "§4, truncation",
+      "lines": [
+        [
+          312,
+          320
+        ]
+      ],
+      "statements": {
+        "Delay.H_spec": [
+          "Windows"
+        ],
+        "Delay.upper": [
+          "Windows"
+        ],
+        "PowerTests.compress": [
+          "Windows"
+        ],
+        "Automaton.clip": [
+          "Enumeration"
+        ],
+        "Automaton.thin": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Theorem 4.1, sharpness",
+      "lines": [
+        [
+          322,
+          369
+        ]
+      ],
+      "statements": {
+        "Landau.g_partition": [
+          "Windows"
+        ],
+        "Examples.full_identity": [
+          "Enumeration"
+        ],
+        "Examples.baseline": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Theorem 4.1",
+      "lines": [
+        [
+          322,
+          369
+        ]
+      ],
+      "statements": {
+        "Increasing.can_select": [
+          "Windows"
+        ],
+        "Increasing.capacity": [
+          "Windows"
+        ],
+        "Increasing.pigeon": [
+          "Windows"
+        ],
+        "Increasing.near_multiple": [
+          "Windows"
+        ],
+        "Increasing.enough": [
+          "Windows"
+        ],
+        "Increasing.exact_window": [
+          "Windows"
+        ],
+        "Landau.g_partition": [
+          "Windows"
+        ],
+        "Examples.full_identity": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Theorem 4.2",
+      "lines": [
+        [
+          371,
+          410
+        ]
+      ],
+      "statements": {
+        "Descents.pattern": [
+          "Windows"
+        ],
+        "Descents.active": [
+          "Windows"
+        ],
+        "Descents.ordinary": [
+          "Windows"
+        ],
+        "Descents.exact": [
+          "Windows"
+        ],
+        "Descents.finite": [
+          "Windows"
+        ],
+        "Descents.least": [
+          "Windows",
+          "Enumeration",
+          "Formula",
+          "Sum",
+          "Primes"
+        ],
+        "Descents.sharp": [
+          "Windows"
+        ],
+        "Descents.longest": [
+          "Windows"
+        ],
+        "Descents.spaced": [
+          "Windows"
+        ],
+        "Landau.g_partition": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Lemma 4.3",
+      "lines": [
+        [
+          412,
+          440
+        ]
+      ],
+      "statements": {
+        "Rigid.valid": [
+          "Windows"
+        ],
+        "Rigid.split": [
+          "Windows"
+        ],
+        "Rigid.full": [
+          "Windows"
+        ],
+        "Rigid.force": [
+          "Windows"
+        ],
+        "Landau.order_spec": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Theorem 4.4 and the following inequality",
+      "lines": [
+        [
+          442,
+          477
+        ]
+      ],
+      "statements": {
+        "Transfer.embed_run": [
+          "Windows"
+        ],
+        "Transfer.lower": [
+          "Windows"
+        ],
+        "Transfer.ordinary": [
+          "Windows"
+        ],
+        "Transfer.translated": [
+          "Windows"
+        ],
+        "Descents.longest": [
+          "Windows"
+        ],
+        "Descents.spaced": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Example 4.5",
+      "lines": [
+        [
+          478,
+          487
+        ]
+      ],
+      "statements": {
+        "Transfer.example_1308": [
+          "Windows"
+        ],
+        "Transfer.embed_run": [
+          "Windows"
+        ],
+        "Rigid.force": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Corollary 4.6",
+      "lines": [
+        [
+          488,
+          497
+        ]
+      ],
+      "statements": {
+        "Transfer.split_order": [
+          "Windows"
+        ],
+        "Transfer.prime_window": [
+          "Windows"
+        ],
+        "Quantitative.power_below": [
+          "Windows"
+        ],
+        "Quantitative.trim_power": [
+          "Windows"
+        ],
+        "Landau.g_partition": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Corollary 4.7",
+      "lines": [
+        [
+          499,
+          556
+        ],
+        [
+          769,
+          772
+        ]
+      ],
+      "statements": {
+        "Transfer.prime_window": [
+          "Windows"
+        ],
+        "Transfer.split_order": [
+          "Windows"
+        ],
+        "Benefit.compare": [
+          "Benefit"
+        ],
+        "Benefit.factor": [
+          "Benefit"
+        ],
+        "Benefit.ratio": [
+          "Benefit"
+        ],
+        "Benefit.room": [
+          "Benefit"
+        ],
+        "Benefit.small_step": [
+          "Benefit"
+        ],
+        "Primorial.baseline": [
+          "Primes"
+        ],
+        "Primorial.coprime": [
+          "Primes"
+        ],
+        "Primorial.crt": [
+          "Primes"
+        ],
+        "Primorial.gain": [
+          "Primes"
+        ],
+        "Primorial.least": [
+          "Primes",
+          "Gain",
+          "Pnt",
+          "Coverage",
+          "LocalBound",
+          "Final"
+        ],
+        "Primorial.longest": [
+          "Primes"
+        ],
+        "Primorial.mem": [
+          "Primes"
+        ],
+        "Primorial.translate": [
+          "Primes"
+        ],
+        "Primorial.unique": [
+          "Primes"
+        ],
+        "Assembled.corollary_reduction": [
+          "Pnt"
+        ],
+        "Assembled.count": [
+          "Pnt"
+        ],
+        "Assembled.prime_number": [
+          "Pnt"
+        ],
+        "Assembled.theta": [
+          "Pnt"
+        ],
+        "Gain.basic": [
+          "Gain"
+        ],
+        "Gain.conclusion": [
+          "Gain"
+        ],
+        "Gain.first": [
+          "Gain"
+        ],
+        "Gain.growth": [
+          "Gain"
+        ],
+        "Gain.positive": [
+          "Gain"
+        ],
+        "Gain.sharp": [
+          "Gain"
+        ],
+        "Inputs.fewer": [
+          "Gain"
+        ],
+        "Inputs.floor_ratio": [
+          "Gain"
+        ],
+        "Inputs.log_m": [
+          "Gain"
+        ],
+        "Inputs.log_x": [
+          "Gain"
+        ],
+        "Inputs.logratio": [
+          "Gain"
+        ],
+        "Inputs.order": [
+          "Gain"
+        ],
+        "Inputs.prime_count": [
+          "Gain"
+        ],
+        "Inputs.prime_product": [
+          "Gain"
+        ],
+        "Inputs.shifted": [
+          "Gain"
+        ],
+        "Inputs.shifted_log": [
+          "Gain"
+        ],
+        "Inputs.shifted_scale": [
+          "Gain"
+        ],
+        "Inputs.small": [
+          "Gain"
+        ],
+        "Inputs.transfer": [
+          "Gain"
+        ],
+        "Iterated.arg": [
+          "Gain"
+        ],
+        "Iterated.large": [
+          "Gain"
+        ],
+        "Iterated.logs": [
+          "Gain"
+        ],
+        "Iterated.size": [
+          "Gain"
+        ],
+        "Iterated.substitute": [
+          "Gain"
+        ],
+        "PrimeInputs.full": [
+          "Gain"
+        ],
+        "PrimeInputs.number": [
+          "Gain"
+        ],
+        "PrimeInputs.pnt": [
+          "Gain"
+        ],
+        "PrimeInputs.prime": [
+          "Gain"
+        ],
+        "PrimeInputs.primes_eq": [
+          "Gain"
+        ],
+        "PrimeInputs.run": [
+          "Gain"
+        ],
+        "PrimeInputs.theta": [
+          "Gain"
+        ],
+        "CutOrder.above": [
+          "Order"
+        ],
+        "CutOrder.below": [
+          "Order"
+        ],
+        "CutOrder.grows": [
+          "Order"
+        ],
+        "CutOrder.law": [
+          "Order"
+        ],
+        "CutOrder.logratio_cut": [
+          "Order"
+        ],
+        "CutOrder.main_cut": [
+          "Order"
+        ],
+        "CutOrder.positive": [
+          "Order"
+        ],
+        "CutOrder.price": [
+          "Order"
+        ],
+        "CutOrder.ratio": [
+          "Order"
+        ],
+        "CutOrder.remainder": [
+          "Order"
+        ],
+        "CutOrder.small_error": [
+          "Order"
+        ],
+        "FullCoverage.covered": [
+          "Coverage"
+        ],
+        "FullCoverage.reduction": [
+          "Coverage"
+        ],
+        "FullCoverage.verified": [
+          "Coverage"
+        ],
+        "OMA.R_Erdos687_erdos_687_variants_fgkmt_R2.main": [
+          "Fgkmt"
+        ],
+        "OMA.coverH1": [
+          "Fgkmt"
+        ],
+        "OMA.coverH2": [
+          "Fgkmt"
+        ],
+        "OMA.coverH3": [
+          "Fgkmt"
+        ],
+        "OMA.coverH4": [
+          "Fgkmt"
+        ],
+        "OrderBounds.decreasing": [
+          "Order"
+        ],
+        "OrderBounds.entry": [
+          "Order"
+        ],
+        "OrderBounds.lower": [
+          "Order"
+        ],
+        "OrderBounds.upper": [
+          "Order"
+        ],
+        "OrderCost.bound": [
+          "Order"
+        ],
+        "OrderCost.cost_eq": [
+          "Order"
+        ],
+        "OrderCost.cost_g": [
+          "Order"
+        ],
+        "OrderCost.cost_lcm": [
+          "Order"
+        ],
+        "OrderCost.cost_le": [
+          "Order"
+        ],
+        "OrderCost.cost_one": [
+          "Order"
+        ],
+        "OrderCost.le_g_of_cost": [
+          "Order"
+        ],
+        "OrderCost.maximum": [
+          "Order"
+        ],
+        "OrderCost.part_eq": [
+          "Order"
+        ],
+        "OrderCost.part_ge": [
+          "Order"
+        ],
+        "OrderCost.prod_part": [
+          "Order"
+        ],
+        "OrderCost.sum_le_product": [
+          "Order"
+        ],
+        "PrimeMass.count_small": [
+          "Order"
+        ],
+        "PrimeMass.error_limit": [
+          "Order"
+        ],
+        "PrimeMass.estimate": [
+          "Order"
+        ],
+        "PrimeMass.limit": [
+          "Order"
+        ],
+        "PrimeMass.partial_sum": [
+          "Order"
+        ],
+        "PrimeMass.triangle": [
+          "Order"
+        ],
+        "PrimeMass.weighted_limit": [
+          "Order"
+        ],
+        "Afterword.bounds": [
+          "Afterword"
+        ],
+        "Afterword.logarithmic": [
+          "Afterword"
+        ],
+        "Afterword.unbounded": [
+          "Afterword"
+        ],
+        "Available.comparison": [
+          "LocalBound"
+        ],
+        "Available.down": [
+          "LocalBound"
+        ],
+        "Available.stock": [
+          "LocalBound"
+        ],
+        "Available.up": [
+          "LocalBound"
+        ],
+        "Available.width": [
+          "LocalBound"
+        ],
+        "Champion.capped": [
+          "LocalBound"
+        ],
+        "Champion.crossing": [
+          "LocalBound"
+        ],
+        "Champion.cutoff": [
+          "LocalBound"
+        ],
+        "Champion.least_cross": [
+          "LocalBound"
+        ],
+        "Champion.mem": [
+          "LocalBound"
+        ],
+        "Champion.one": [
+          "LocalBound"
+        ],
+        "Champion.over": [
+          "LocalBound"
+        ],
+        "Champion.pair": [
+          "LocalBound"
+        ],
+        "Champion.small": [
+          "LocalBound"
+        ],
+        "Consequences.combined": [
+          "Final"
+        ],
+        "Consequences.comparisons": [
+          "Final"
+        ],
+        "Consequences.estimates": [
+          "Final"
+        ],
+        "Consequences.finite_gain": [
+          "Final"
+        ],
+        "Consequences.rho_size": [
+          "Final"
+        ],
+        "Crossing.advance": [
+          "LocalBound"
+        ],
+        "Crossing.exact_bound": [
+          "LocalBound"
+        ],
+        "Crossing.local_bound": [
+          "LocalBound"
+        ],
+        "Crossing.walk": [
+          "LocalBound"
+        ],
+        "Exchange.down_exp": [
+          "LocalBound"
+        ],
+        "Exchange.log_gain": [
+          "LocalBound"
+        ],
+        "Exchange.one_step": [
+          "LocalBound"
+        ],
+        "Exchange.step": [
+          "LocalBound"
+        ],
+        "Exchange.up_exp": [
+          "LocalBound"
+        ],
+        "Increments.add_lower": [
+          "LocalBound"
+        ],
+        "Increments.center": [
+          "LocalBound"
+        ],
+        "Increments.change_cost": [
+          "LocalBound"
+        ],
+        "Increments.change_score": [
+          "LocalBound"
+        ],
+        "Increments.fac": [
+          "LocalBound"
+        ],
+        "Increments.mono": [
+          "LocalBound"
+        ],
+        "Increments.occurs": [
+          "LocalBound"
+        ],
+        "Increments.other": [
+          "LocalBound"
+        ],
+        "Increments.price_log": [
+          "LocalBound"
+        ],
+        "Increments.sub_upper": [
+          "LocalBound"
+        ],
+        "Increments.tied": [
+          "LocalBound"
+        ],
+        "JacobsthalGain.corollary": [
+          "Final"
+        ],
+        "JacobsthalGain.exact_cost": [
+          "Final"
+        ],
+        "JacobsthalGain.intervals": [
+          "Final"
+        ],
+        "JacobsthalGain.nearby": [
+          "Final"
+        ],
+        "JacobsthalGain.uniform_local": [
+          "Final"
+        ],
+        "PrimeError.bound": [
+          "Short"
+        ],
+        "ShortLive.stock": [
+          "Short"
+        ],
+        "ShortPrimes.interval": [
+          "Short"
+        ],
+        "ShortPrimes.slow": [
+          "Short"
+        ],
+        "ShortPrimes.supply": [
+          "Short"
+        ],
+        "ShortPrimes.theta_estimate": [
+          "Short"
+        ],
+        "ShortPrimes.uniform": [
+          "Short"
+        ],
+        "Threshold.logs": [
+          "LocalBound"
+        ],
+        "Threshold.lower_root": [
+          "LocalBound"
+        ],
+        "Threshold.upper_root": [
+          "LocalBound"
+        ]
+      }
+    },
+    {
+      "section": "Theorem 5.1",
+      "lines": [
+        [
+          558,
+          692
+        ]
+      ],
+      "statements": {
+        "Sieve.centered": [
+          "Windows"
+        ],
+        "Sieve.common_projection": [
+          "Windows"
+        ],
+        "Sieve.next_digit": [
+          "Windows"
+        ],
+        "Brun.indicator": [
+          "Windows"
+        ],
+        "Brun.brackets": [
+          "Windows"
+        ],
+        "Brun.gap": [
+          "Windows"
+        ],
+        "Brun.moment": [
+          "Windows"
+        ],
+        "Examples.baseline": [
+          "Enumeration"
+        ],
+        "IntervalSieve.adjacent": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.admissible": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.alternating": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.estimate": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.exact_count": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.expand": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.expand_main": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.indicator": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.lower": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.mass_nonneg": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.narrow": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.pointwise": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.product_bounds": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.rounding": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.sieve": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.split_class": [
+          "IntervalSieve"
+        ],
+        "IntervalSieve.uniform": [
+          "IntervalSieve"
+        ],
+        "LargeClasses.cost": [
+          "LargeClasses"
+        ],
+        "LargeClasses.dvd": [
+          "LargeClasses"
+        ],
+        "LargeClasses.margin": [
+          "LargeClasses"
+        ],
+        "LargeClasses.mem_lost": [
+          "LargeClasses"
+        ],
+        "LargeClasses.prod_bound": [
+          "LargeClasses"
+        ],
+        "LargeClasses.survivor": [
+          "LargeClasses"
+        ],
+        "LargeClasses.thin_budget": [
+          "LargeClasses"
+        ],
+        "LargeClasses.union_bound": [
+          "LargeClasses"
+        ],
+        "PrimeBudget.budget": [
+          "PrimeBudget"
+        ],
+        "PrimeBudget.combine": [
+          "PrimeBudget"
+        ],
+        "PrimeBudget.counting": [
+          "PrimeBudget"
+        ],
+        "PrimeBudget.depth": [
+          "PrimeBudget"
+        ],
+        "PrimeBudget.enlarge": [
+          "PrimeBudget"
+        ],
+        "PrimeBudget.four": [
+          "PrimeBudget"
+        ],
+        "PrimeBudget.modulus": [
+          "PrimeBudget"
+        ],
+        "PrimeBudget.power": [
+          "PrimeBudget"
+        ],
+        "PrimeBudget.select": [
+          "PrimeBudget"
+        ],
+        "PrimeBudget.sizes": [
+          "PrimeBudget"
+        ],
+        "ArithmeticWindow.assemble": [
+          "Reduction"
+        ],
+        "ArithmeticWindow.bill": [
+          "Reduction"
+        ],
+        "ArithmeticWindow.first": [
+          "Reduction"
+        ],
+        "ArithmeticWindow.piece": [
+          "Reduction"
+        ],
+        "ArithmeticWindow.projection": [
+          "Reduction"
+        ],
+        "ArithmeticWindow.shifted": [
+          "Reduction"
+        ],
+        "Cluster.avoid": [
+          "Reduction"
+        ],
+        "Cluster.collect": [
+          "Reduction"
+        ],
+        "Cluster.few": [
+          "Reduction"
+        ],
+        "Cluster.fit_add": [
+          "Reduction"
+        ],
+        "Cluster.projects": [
+          "Reduction"
+        ],
+        "Cluster.survive": [
+          "Reduction"
+        ],
+        "Cluster.total_mass": [
+          "Reduction"
+        ],
+        "Cluster.weight": [
+          "Reduction"
+        ],
+        "FixedResidue.active": [
+          "Reduction"
+        ],
+        "FixedResidue.coincidence": [
+          "Reduction"
+        ],
+        "FixedResidue.common": [
+          "Reduction"
+        ],
+        "FixedResidue.coprime": [
+          "Reduction"
+        ],
+        "FixedResidue.decompose": [
+          "Reduction"
+        ],
+        "FixedResidue.join": [
+          "Reduction"
+        ],
+        "FixedResidue.lift": [
+          "Reduction"
+        ],
+        "FixedResidue.one_class": [
+          "Reduction"
+        ],
+        "FixedResidue.one_projection": [
+          "Reduction"
+        ],
+        "FixedResidue.positive": [
+          "Reduction"
+        ],
+        "FixedResidue.prescribe": [
+          "Reduction"
+        ],
+        "FixedResidue.protect": [
+          "Reduction"
+        ],
+        "FixedResidue.support": [
+          "Reduction"
+        ],
+        "FixedResidue.supported": [
+          "Reduction"
+        ],
+        "FixedResidue.unit": [
+          "Reduction"
+        ],
+        "Middle.at_scale": [
+          "Middle"
+        ],
+        "Middle.costs": [
+          "Middle"
+        ],
+        "Middle.divides": [
+          "Middle"
+        ],
+        "Middle.divides_order": [
+          "Middle"
+        ],
+        "Middle.dyadic": [
+          "Middle"
+        ],
+        "Middle.lcm": [
+          "Middle"
+        ],
+        "Middle.lower": [
+          "Middle"
+        ],
+        "SignedWindow.first": [
+          "Signed"
+        ],
+        "SignedWindow.pack": [
+          "Signed"
+        ],
+        "SignedWindow.packet_spec": [
+          "Signed"
+        ],
+        "SignedWindow.reduce": [
+          "Signed"
+        ],
+        "WindowEstimate.comparison": [
+          "Scale"
+        ],
+        "WindowEstimate.least": [
+          "Scale"
+        ],
+        "WindowEstimate.logarithms": [
+          "Scale"
+        ],
+        "WindowEstimate.lower": [
+          "Scale"
+        ],
+        "WindowEstimate.primorial": [
+          "Scale"
+        ],
+        "WindowEstimate.theta": [
+          "Scale"
+        ],
+        "WindowEstimate.upper": [
+          "Scale"
+        ]
+      }
+    },
+    {
+      "section": "Theorem 5.1, centered reduction and local congruences",
+      "lines": [
+        [
+          570,
+          598
+        ],
+        [
+          615,
+          656
+        ]
+      ],
+      "statements": {
+        "Single.single": [
+          "Windows"
+        ],
+        "Assign.assignment": [
+          "Windows"
+        ],
+        "Sieve.centered": [
+          "Windows"
+        ],
+        "Sieve.shift": [
+          "Windows"
+        ],
+        "Sieve.pullback": [
+          "Windows"
+        ],
+        "Sieve.reduce_modulus": [
+          "Windows"
+        ],
+        "Sieve.common_projection": [
+          "Windows"
+        ],
+        "Sieve.next_digit": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "§6, Table 1, scan and numerical checks",
+      "lines": [
+        [
+          694,
+          755
+        ]
+      ],
+      "statements": {
+        "Examples.first_179": [
+          "Enumeration"
+        ],
+        "Examples.first_seven": [
+          "Enumeration"
+        ],
+        "PowerTests.compress": [
+          "Windows"
+        ],
+        "Masks.branch": [
+          "Scan"
+        ],
+        "Masks.cap": [
+          "Scan"
+        ],
+        "Masks.first_cover": [
+          "Scan"
+        ],
+        "Masks.piece": [
+          "Scan"
+        ],
+        "Masks.retain": [
+          "Scan"
+        ],
+        "Masks.upper": [
+          "Scan"
+        ],
+        "PrefixScan.advance": [
+          "Scan"
+        ],
+        "PrefixScan.correct": [
+          "Scan"
+        ],
+        "PrefixScan.cut_iff": [
+          "Scan"
+        ],
+        "PrefixScan.discard": [
+          "Scan"
+        ],
+        "PrefixScan.exists_furthest": [
+          "Scan"
+        ],
+        "Certificates.lower1": [
+          "Rows"
+        ],
+        "Certificates.lower10": [
+          "Rows"
+        ],
+        "Certificates.lower11": [
+          "Rows"
+        ],
+        "Certificates.lower12": [
+          "Rows"
+        ],
+        "Certificates.lower13": [
+          "Rows"
+        ],
+        "Certificates.lower14": [
+          "Rows"
+        ],
+        "Certificates.lower15": [
+          "Rows"
+        ],
+        "Certificates.lower2": [
+          "Rows"
+        ],
+        "Certificates.lower3": [
+          "Rows"
+        ],
+        "Certificates.lower4": [
+          "Rows"
+        ],
+        "Certificates.lower5": [
+          "Rows"
+        ],
+        "Certificates.lower6": [
+          "Rows"
+        ],
+        "Certificates.lower7": [
+          "Rows"
+        ],
+        "Certificates.lower8": [
+          "Rows"
+        ],
+        "Certificates.lower9": [
+          "Rows"
+        ],
+        "Exclude.assemble": [
+          "Table"
+        ],
+        "Exclude.band_spec": [
+          "Table"
+        ],
+        "Exclude.base_spec": [
+          "Table"
+        ],
+        "Exclude.branches": [
+          "Table"
+        ],
+        "Exclude.cache_eq": [
+          "Table"
+        ],
+        "Exclude.largest_bound": [
+          "Table"
+        ],
+        "Exclude.mask_spec": [
+          "Table"
+        ],
+        "Exclude.profile": [
+          "Table"
+        ],
+        "Exclude.sound": [
+          "Table"
+        ],
+        "Exclude.upper": [
+          "Table"
+        ],
+        "Profiles.canonical": [
+          "Rows"
+        ],
+        "Profiles.certified": [
+          "Rows"
+        ],
+        "Profiles.contains": [
+          "Rows"
+        ],
+        "Profiles.order_perm": [
+          "Rows"
+        ],
+        "Rows.bounds1": [
+          "Rows"
+        ],
+        "Rows.bounds10": [
+          "Rows"
+        ],
+        "Rows.bounds11": [
+          "Rows"
+        ],
+        "Rows.bounds12": [
+          "Rows"
+        ],
+        "Rows.bounds13": [
+          "Rows"
+        ],
+        "Rows.bounds14": [
+          "Rows"
+        ],
+        "Rows.bounds15": [
+          "Rows"
+        ],
+        "Rows.bounds2": [
+          "Rows"
+        ],
+        "Rows.bounds3": [
+          "Rows"
+        ],
+        "Rows.bounds4": [
+          "Rows"
+        ],
+        "Rows.bounds5": [
+          "Rows"
+        ],
+        "Rows.bounds6": [
+          "Rows"
+        ],
+        "Rows.bounds7": [
+          "Rows"
+        ],
+        "Rows.bounds8": [
+          "Rows"
+        ],
+        "Rows.bounds9": [
+          "Rows"
+        ],
+        "ScanCheck.best_spec": [
+          "Rows"
+        ],
+        "ScanCheck.cut_test": [
+          "Rows"
+        ],
+        "ScanCheck.exact_fit": [
+          "Rows"
+        ],
+        "ScanCheck.longest": [
+          "Rows"
+        ],
+        "ScanCheck.lower": [
+          "Rows"
+        ],
+        "ScanCheck.perm_spec": [
+          "Rows"
+        ],
+        "ScanCheck.run_spec": [
+          "Rows"
+        ],
+        "TableOne.candidates": [
+          "Table"
+        ],
+        "TableOne.row1": [
+          "Table"
+        ],
+        "TableOne.row10": [
+          "Table"
+        ],
+        "TableOne.row11": [
+          "Table"
+        ],
+        "TableOne.row12": [
+          "Table"
+        ],
+        "TableOne.row13": [
+          "Table"
+        ],
+        "TableOne.row14": [
+          "Table"
+        ],
+        "TableOne.row15": [
+          "Table"
+        ],
+        "TableOne.row2": [
+          "Table"
+        ],
+        "TableOne.row3": [
+          "Table"
+        ],
+        "TableOne.row4": [
+          "Table"
+        ],
+        "TableOne.row5": [
+          "Table"
+        ],
+        "TableOne.row6": [
+          "Table"
+        ],
+        "TableOne.row7": [
+          "Table"
+        ],
+        "TableOne.row8": [
+          "Table"
+        ],
+        "TableOne.row9": [
+          "Table"
+        ]
+      }
+    },
+    {
+      "section": "Theorem A.1",
+      "lines": [
+        [
+          776,
+          789
+        ],
+        [
+          851,
+          862
+        ]
+      ],
+      "statements": {
+        "PowerTests.quartic": [
+          "Windows"
+        ],
+        "PowerTests.diverges": [
+          "Windows"
+        ],
+        "Delay.upper": [
+          "Windows"
+        ],
+        "FourthRoot.choose_ratio": [
+          "FourthRoot"
+        ],
+        "FourthRoot.explicit": [
+          "FourthRoot"
+        ],
+        "FourthRoot.separation": [
+          "FourthRoot"
+        ],
+        "FourthRoot.limit": [
+          "FourthRoot"
+        ]
+      }
+    },
+    {
+      "section": "Lemma A.2",
+      "lines": [
+        [
+          791,
+          815
+        ]
+      ],
+      "statements": {
+        "Forced.hit": [
+          "Windows"
+        ],
+        "Forced.forced": [
+          "Windows"
+        ],
+        "Delay.perm": [
+          "Windows"
+        ],
+        "Delay.hitting": [
+          "Windows"
+        ],
+        "Delay.delay": [
+          "Windows"
+        ],
+        "Delay.lower": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Lemma A.3",
+      "lines": [
+        [
+          817,
+          849
+        ]
+      ],
+      "statements": {
+        "Quantitative.large_multiple": [
+          "Windows"
+        ],
+        "Quantitative.fixed_loss": [
+          "Windows"
+        ]
+      }
+    },
+    {
+      "section": "Theorem B.1, (4)",
+      "lines": [
+        [
+          864,
+          912
+        ]
+      ],
+      "statements": {
+        "Enumeration.mem_enumerate": [
+          "Enumeration"
+        ],
+        "Enumeration.enumerate_nodup": [
+          "Enumeration"
+        ],
+        "Enumeration.transfer": [
+          "Enumeration"
+        ],
+        "Series.count_system": [
+          "Enumeration"
+        ],
+        "Series.system_unique": [
+          "Enumeration"
+        ],
+        "Series.system_rational": [
+          "Enumeration"
+        ],
+        "Series.normal_injective": [
+          "Enumeration"
+        ],
+        "Enumeration.rational": [
+          "Enumeration"
+        ],
+        "Enumeration.mem_family": [
+          "Enumeration"
+        ],
+        "Enumeration.family_nodup": [
+          "Enumeration"
+        ],
+        "Enumeration.finite_family": [
+          "Enumeration"
+        ],
+        "Enumeration.family_rational": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Theorem B.1, automaton",
+      "lines": [
+        [
+          868,
+          901
+        ]
+      ],
+      "statements": {
+        "Automaton.short_test": [
+          "Enumeration"
+        ],
+        "Automaton.states_length": [
+          "Enumeration"
+        ],
+        "Loops.finite_states": [
+          "Enumeration"
+        ],
+        "Loops.recognizes": [
+          "Enumeration"
+        ],
+        "Loops.constant_tail": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Appendix B, (5)",
+      "lines": [
+        [
+          913,
+          944
+        ]
+      ],
+      "statements": {
+        "Loops.one_loop": [
+          "Enumeration"
+        ],
+        "Loops.rank_drop": [
+          "Enumeration"
+        ],
+        "Loops.no_tail_loop": [
+          "Enumeration"
+        ],
+        "Paths.unique": [
+          "Enumeration"
+        ],
+        "Paths.Trace.conservation": [
+          "Enumeration"
+        ],
+        "Paths.Trace.rank_bound": [
+          "Enumeration"
+        ],
+        "Paths.tail_dichotomy": [
+          "Enumeration"
+        ],
+        "Paths.path_bijection": [
+          "Enumeration"
+        ],
+        "Paths.expansion": [
+          "Enumeration"
+        ],
+        "Paths.coefficient_step": [
+          "Enumeration"
+        ],
+        "Paths.coefficient_stop": [
+          "Enumeration"
+        ],
+        "Paths.geometric_factor": [
+          "Enumeration"
+        ],
+        "Paths.skeleton_nonzero": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Corollary B.2",
+      "lines": [
+        [
+          945,
+          969
+        ]
+      ],
+      "statements": {
+        "Paths.expansion": [
+          "Enumeration"
+        ],
+        "Paths.geometric_factor": [
+          "Enumeration"
+        ],
+        "Paths.last_zero": [
+          "Enumeration"
+        ],
+        "Paths.loop_bound": [
+          "Enumeration"
+        ],
+        "Rates.increasing": [
+          "Rates"
+        ],
+        "Rates.root": [
+          "Rates"
+        ],
+        "Rates.disk": [
+          "Rates"
+        ],
+        "Rates.simple": [
+          "Rates"
+        ],
+        "Factors.clear_linear": [
+          "Factors"
+        ],
+        "Factors.clear_slope": [
+          "Factors"
+        ],
+        "Factors.clear_subcritical": [
+          "Factors"
+        ],
+        "Factors.edge_form": [
+          "Factors"
+        ],
+        "Factors.eval": [
+          "Factors"
+        ],
+        "Factors.factor": [
+          "Factors"
+        ],
+        "Factors.finite": [
+          "Factors"
+        ],
+        "Factors.loop": [
+          "Factors"
+        ],
+        "Factors.loop_form": [
+          "Factors"
+        ],
+        "Factors.loops_id": [
+          "Factors"
+        ],
+        "Factors.paths": [
+          "Factors"
+        ],
+        "Factors.power": [
+          "Factors"
+        ],
+        "Factors.rescale": [
+          "Factors"
+        ],
+        "Factors.root": [
+          "Factors"
+        ],
+        "Factors.slope_pos": [
+          "Factors"
+        ],
+        "Factors.tail": [
+          "Factors"
+        ],
+        "Leading.edge": [
+          "Leading"
+        ],
+        "Leading.lift": [
+          "Leading"
+        ],
+        "Leading.loop": [
+          "Leading"
+        ],
+        "Leading.maximum": [
+          "Leading"
+        ],
+        "Leading.multiply": [
+          "Leading"
+        ],
+        "Leading.path_order": [
+          "Leading"
+        ],
+        "Leading.pole": [
+          "Leading"
+        ],
+        "Leading.product": [
+          "Leading"
+        ],
+        "Leading.reciprocal": [
+          "Leading"
+        ],
+        "Leading.regular": [
+          "Leading"
+        ],
+        "Shape.Clear.mul": [
+          "Factors"
+        ],
+        "Shape.Clear.ne": [
+          "Factors"
+        ],
+        "Shape.Clear.one": [
+          "Factors"
+        ],
+        "Shape.add": [
+          "Factors"
+        ],
+        "Shape.eventually_poly": [
+          "Factors"
+        ],
+        "Shape.finite": [
+          "Factors"
+        ],
+        "Shape.growth": [
+          "Factors"
+        ],
+        "Shape.multiply": [
+          "Factors"
+        ],
+        "Shape.poly": [
+          "Factors"
+        ],
+        "Shape.product": [
+          "Factors"
+        ],
+        "Shape.sum": [
+          "Factors"
+        ],
+        "Shape.sum_high": [
+          "Factors"
+        ],
+        "Transfer.asymptotic": [
+          "Transfer"
+        ],
+        "Transfer.contract": [
+          "Transfer"
+        ],
+        "Transfer.degree_bound": [
+          "Transfer"
+        ],
+        "Transfer.divide": [
+          "Transfer"
+        ],
+        "Transfer.eventual": [
+          "Transfer"
+        ],
+        "Transfer.linear": [
+          "Transfer"
+        ],
+        "Transfer.polynomial": [
+          "Transfer"
+        ],
+        "Transfer.precise": [
+          "Transfer"
+        ],
+        "Transfer.top_coeff": [
+          "Transfer"
+        ],
+        "Attain.coefficient": [
+          "Spectrum"
+        ],
+        "Growth.exponential": [
+          "Spectrum"
+        ],
+        "Growth.initial_live": [
+          "Spectrum"
+        ],
+        "Growth.least": [
+          "Spectrum"
+        ],
+        "Growth.minimum": [
+          "Spectrum"
+        ],
+        "Growth.original": [
+          "Spectrum"
+        ],
+        "Growth.positive": [
+          "Spectrum"
+        ],
+        "Growth.remaining": [
+          "Spectrum"
+        ],
+        "Growth.small": [
+          "Spectrum"
+        ],
+        "Growth.touch": [
+          "Spectrum"
+        ],
+        "Ordinary.all": [
+          "Spectrum"
+        ],
+        "Ordinary.decompose": [
+          "Spectrum"
+        ],
+        "Ordinary.diff_ordinary": [
+          "Spectrum"
+        ],
+        "Ordinary.first": [
+          "Spectrum"
+        ],
+        "Ordinary.grouped": [
+          "Spectrum"
+        ],
+        "Ordinary.no_words": [
+          "Spectrum"
+        ],
+        "Ordinary.no_zero": [
+          "Spectrum"
+        ],
+        "Ordinary.plus_series": [
+          "Spectrum"
+        ],
+        "Ordinary.plus_val": [
+          "Spectrum"
+        ],
+        "Ordinary.proper": [
+          "Spectrum"
+        ],
+        "Ordinary.proper_parts": [
+          "Spectrum"
+        ],
+        "Ordinary.shift_ordinary": [
+          "Spectrum"
+        ],
+        "Ordinary.shift_val": [
+          "Spectrum"
+        ],
+        "Ordinary.start_series": [
+          "Spectrum"
+        ],
+        "Ordinary.sum_pieces": [
+          "Spectrum"
+        ],
+        "Ordinary.val_range": [
+          "Spectrum"
+        ],
+        "Ordinary.zero_weight": [
+          "Spectrum"
+        ],
+        "Routes.advance": [
+          "Spectrum"
+        ],
+        "Routes.dead": [
+          "Spectrum"
+        ],
+        "Routes.decompose": [
+          "Spectrum"
+        ],
+        "Routes.edge_form": [
+          "Spectrum"
+        ],
+        "Routes.labels": [
+          "Spectrum"
+        ],
+        "Routes.maximum": [
+          "Spectrum"
+        ],
+        "Routes.mem": [
+          "Spectrum"
+        ],
+        "Routes.one": [
+          "Spectrum"
+        ],
+        "Routes.one_sum": [
+          "Spectrum"
+        ],
+        "Routes.path_bound": [
+          "Spectrum"
+        ],
+        "Routes.state": [
+          "Spectrum"
+        ]
+      }
+    },
+    {
+      "section": "Lemma C.1",
+      "lines": [
+        [
+          971,
+          994
+        ]
+      ],
+      "statements": {
+        "Maximal.safe_to_loop": [
+          "Enumeration"
+        ],
+        "Maximal.loop_safe": [
+          "Enumeration"
+        ],
+        "Maximal.maximal_iff": [
+          "Enumeration"
+        ],
+        "Maximal.normalized_of_max_loop": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Theorem C.2, (6)–(8)",
+      "lines": [
+        [
+          995,
+          1060
+        ]
+      ],
+      "statements": {
+        "Spectrum.Test.normalize_pass": [
+          "Enumeration"
+        ],
+        "Spectrum.check_correct": [
+          "Enumeration"
+        ],
+        "Spectrum.canonical_essential": [
+          "Enumeration"
+        ],
+        "Alphabet.normalized_of_maximal": [
+          "Enumeration"
+        ],
+        "Realize.maximal_iff": [
+          "Enumeration"
+        ],
+        "Realize.spectrum": [
+          "Enumeration"
+        ],
+        "Realize.factorization": [
+          "Enumeration"
+        ],
+        "Realize.Gaps.weights": [
+          "Enumeration"
+        ],
+        "Realize.gaps_count": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Appendix C, divisor obstruction",
+      "lines": [
+        [
+          1062,
+          1070
+        ]
+      ],
+      "statements": {
+        "Spectrum.common_divisor_closure": [
+          "Enumeration"
+        ],
+        "Spectrum.divisor_closed": [
+          "Enumeration"
+        ],
+        "Spectrum.counterexample": [
+          "Enumeration"
+        ]
+      }
+    },
+    {
+      "section": "Corollary C.3, (9)",
+      "lines": [
+        [
+          1072,
+          1092
+        ]
+      ],
+      "statements": {
+        "Realize.spectrum": [
+          "Enumeration"
+        ],
+        "Realize.gaps_mem": [
+          "Enumeration"
+        ],
+        "Realize.gaps_nodup": [
+          "Enumeration"
+        ],
+        "Realize.gaps_count": [
+          "Enumeration"
+        ],
+        "Maximal.normalized_of_max_loop": [
+          "Enumeration"
+        ],
+        "Rates.increasing": [
+          "Rates"
+        ],
+        "Rates.root": [
+          "Rates"
+        ],
+        "Rates.strict": [
+          "Rates"
+        ],
+        "Rates.disk": [
+          "Rates"
+        ],
+        "Rates.simple": [
+          "Rates"
+        ],
+        "Rates.order": [
+          "Rates"
+        ],
+        "PowersGF.commute": [
+          "Sum"
+        ],
+        "PowersGF.formula": [
+          "Sum"
+        ],
+        "PowersGF.fraction": [
+          "Sum"
+        ],
+        "PowersGF.injective": [
+          "Sum"
+        ],
+        "PowersGF.realization": [
+          "Sum"
+        ],
+        "PowersGF.recurrence": [
+          "Sum"
+        ],
+        "PowersGF.transfer": [
+          "Sum"
+        ],
+        "RealizePole.all_orders": [
+          "Series"
+        ],
+        "RealizePole.analytic": [
+          "Series"
+        ],
+        "RealizePole.orderJ": [
+          "Series"
+        ],
+        "Factors.clear_linear": [
+          "Factors"
+        ],
+        "Factors.clear_slope": [
+          "Factors"
+        ],
+        "Factors.clear_subcritical": [
+          "Factors"
+        ],
+        "Factors.edge_form": [
+          "Factors"
+        ],
+        "Factors.eval": [
+          "Factors"
+        ],
+        "Factors.factor": [
+          "Factors"
+        ],
+        "Factors.finite": [
+          "Factors"
+        ],
+        "Factors.loop": [
+          "Factors"
+        ],
+        "Factors.loop_form": [
+          "Factors"
+        ],
+        "Factors.loops_id": [
+          "Factors"
+        ],
+        "Factors.paths": [
+          "Factors"
+        ],
+        "Factors.power": [
+          "Factors"
+        ],
+        "Factors.realized": [
+          "Factors"
+        ],
+        "Factors.rescale": [
+          "Factors"
+        ],
+        "Factors.root": [
+          "Factors"
+        ],
+        "Factors.slope_pos": [
+          "Factors"
+        ],
+        "Factors.tail": [
+          "Factors"
+        ],
+        "Shape.Clear.mul": [
+          "Factors"
+        ],
+        "Shape.Clear.ne": [
+          "Factors"
+        ],
+        "Shape.Clear.one": [
+          "Factors"
+        ],
+        "Shape.add": [
+          "Factors"
+        ],
+        "Shape.eventually_poly": [
+          "Factors"
+        ],
+        "Shape.finite": [
+          "Factors"
+        ],
+        "Shape.growth": [
+          "Factors"
+        ],
+        "Shape.multiply": [
+          "Factors"
+        ],
+        "Shape.poly": [
+          "Factors"
+        ],
+        "Shape.product": [
+          "Factors"
+        ],
+        "Shape.sum": [
+          "Factors"
+        ],
+        "Shape.sum_high": [
+          "Factors"
+        ],
+        "Transfer.asymptotic": [
+          "Transfer"
+        ],
+        "Transfer.contract": [
+          "Transfer"
+        ],
+        "Transfer.degree_bound": [
+          "Transfer"
+        ],
+        "Transfer.divide": [
+          "Transfer"
+        ],
+        "Transfer.eventual": [
+          "Transfer"
+        ],
+        "Transfer.linear": [
+          "Transfer"
+        ],
+        "Transfer.polynomial": [
+          "Transfer"
+        ],
+        "Transfer.precise": [
+          "Transfer"
+        ],
+        "Transfer.top_coeff": [
+          "Transfer"
+        ],
+        "Attain.coefficient": [
+          "Spectrum"
+        ],
+        "Attain.combine": [
+          "Spectrum"
+        ],
+        "Attain.empty": [
+          "Spectrum"
+        ],
+        "Attain.initial": [
+          "Spectrum"
+        ],
+        "Attain.minus": [
+          "Spectrum"
+        ],
+        "Attain.regularity": [
+          "Spectrum"
+        ],
+        "Attain.sufficiency": [
+          "Spectrum"
+        ],
+        "Attain.y": [
+          "Spectrum"
+        ],
+        "Growth.exponential": [
+          "Spectrum"
+        ],
+        "Growth.initial_live": [
+          "Spectrum"
+        ],
+        "Growth.least": [
+          "Spectrum"
+        ],
+        "Growth.minimum": [
+          "Spectrum"
+        ],
+        "Growth.original": [
+          "Spectrum"
+        ],
+        "Growth.positive": [
+          "Spectrum"
+        ],
+        "Growth.remaining": [
+          "Spectrum"
+        ],
+        "Growth.small": [
+          "Spectrum"
+        ],
+        "Growth.touch": [
+          "Spectrum"
+        ],
+        "Ordinary.all": [
+          "Spectrum"
+        ],
+        "Ordinary.decompose": [
+          "Spectrum"
+        ],
+        "Ordinary.diff_ordinary": [
+          "Spectrum"
+        ],
+        "Ordinary.first": [
+          "Spectrum"
+        ],
+        "Ordinary.grouped": [
+          "Spectrum"
+        ],
+        "Ordinary.no_words": [
+          "Spectrum"
+        ],
+        "Ordinary.no_zero": [
+          "Spectrum"
+        ],
+        "Ordinary.plus_series": [
+          "Spectrum"
+        ],
+        "Ordinary.plus_val": [
+          "Spectrum"
+        ],
+        "Ordinary.proper": [
+          "Spectrum"
+        ],
+        "Ordinary.proper_parts": [
+          "Spectrum"
+        ],
+        "Ordinary.shift_ordinary": [
+          "Spectrum"
+        ],
+        "Ordinary.shift_val": [
+          "Spectrum"
+        ],
+        "Ordinary.start_series": [
+          "Spectrum"
+        ],
+        "Ordinary.sum_pieces": [
+          "Spectrum"
+        ],
+        "Ordinary.val_range": [
+          "Spectrum"
+        ],
+        "Ordinary.zero_weight": [
+          "Spectrum"
+        ],
+        "Routes.advance": [
+          "Spectrum"
+        ],
+        "Routes.dead": [
+          "Spectrum"
+        ],
+        "Routes.decompose": [
+          "Spectrum"
+        ],
+        "Routes.edge_form": [
+          "Spectrum"
+        ],
+        "Routes.labels": [
+          "Spectrum"
+        ],
+        "Routes.maximum": [
+          "Spectrum"
+        ],
+        "Routes.mem": [
+          "Spectrum"
+        ],
+        "Routes.one": [
+          "Spectrum"
+        ],
+        "Routes.one_sum": [
+          "Spectrum"
+        ],
+        "Routes.path_bound": [
+          "Spectrum"
+        ],
+        "Routes.state": [
+          "Spectrum"
+        ],
+        "SpectrumLimit.arbitrary": [
+          "Spectrum"
+        ],
+        "SpectrumLimit.maximal": [
+          "Spectrum"
+        ],
+        "SpectrumLimit.necessary": [
+          "Spectrum"
+        ],
+        "SpectrumLimit.no_exp": [
+          "Spectrum"
+        ],
+        "SpectrumLimit.rate": [
+          "Spectrum"
+        ],
+        "SpectrumLimit.spectrum": [
+          "Spectrum"
+        ]
+      }
+    },
+    {
+      "section": "Example C.4",
+      "lines": [
+        [
+          1094,
+          1109
+        ]
+      ],
+      "statements": {
+        "Examples.example_alphabets": [
+          "Enumeration"
+        ],
+        "Realize.family_iff": [
+          "Enumeration"
+        ],
+        "Mixed.exact_chain": [
+          "Enumeration"
+        ],
+        "Mixed.unique_cuts": [
+          "Enumeration"
+        ],
+        "Mixed.not_hereditary": [
+          "Enumeration"
+        ],
+        "MixedFormula.fraction": [
+          "Formula"
+        ],
+        "MixedFormula.transfer": [
+          "Formula"
+        ],
+        "MixedFormula.two_rows": [
+          "Formula"
+        ],
+        "MixedPole.root": [
+          "Pole"
+        ],
+        "MixedPole.simple": [
+          "Pole"
+        ],
+        "MixedPole.double": [
+          "Pole"
+        ],
+        "MixedPole.example_C4": [
+          "Pole"
+        ]
+      }
+    }
+  ]
+}

@@ -7,7 +7,17 @@ The computation of powers uses zero-based positions. The first positive exponent
 is counted from one. A progression starts at index zero and its window counts
 terms. This distinction is essential for the Jacobsthal and spacing statements.
 
-## Verification scope
+## Current verification
+
+[Results, configurations and run links](VERIFICATION.md) · [Declaration index](verification-index.json)
+
+The checks cover all 33 groups of mathematical results in preprint v1.
+Start with the index for the exact revision of each proof. The 35 full
+mechanical preflights include the analytic bounds, growth and table checks.
+The verification notes below follow the development in chronological order.
+The proof source is unchanged from [the last proof commit](https://github.com/XenoAmess/permutation-powers-palomar/tree/e3d2e11a7bb84d0001f996a8c5145616e4e58f74).
+
+## Original verification scope
 
 Use Lean 4.37.1 and its bundled Std. Run `lake build` to build the two
 independent statements and their solutions. The declarations with proof
@@ -19,22 +29,20 @@ separate sections to preserve namespace scope. A small number of auxiliary
 definitions and the existence proof for Landau's maximum are made public.
 This preserves generated pattern-matching declarations across the two sides.
 
-The two configurations in checks/ cover 305 public theorems and the shared
+The two initial configurations in checks/ cover 305 public theorems and the shared
 existence lemmas used in definitions. The name Windows refers to the
 mathematical windows. The index maps theorem names to original source files
 and individual claims. It records local coverage, not an outcome of a registry
-submission. The MIT license covers this proof development.
+submission. The original code uses the MIT license. Later third-party contributions retain their own licenses.
 
-## Boundaries
+## Scope at the original release
 
-This is a partial formalization of the article. At release, 27 of 33 groups
-had complete local proofs. The remaining six groups only have the indicated
+At the original release, 27 of 33 groups
+had complete local proofs. The remaining six groups then had the indicated
 component results. They comprise the analytic application in Corollary 4.7,
 the global estimates in Theorem 5.1, the analytic extraction in Corollaries
 B.2 and C.3, the specific rational simplification and pole of Example C.4,
-and the exhaustive computations in Section 6. Neither the standalone checks
-nor a successful mechanical preflight for these declarations would certify
-the outstanding assertions. Code and evidence for the independent numerical
+and the exhaustive computations in Section 6. Subsequent checks cover these six groups. Code and evidence for the independent numerical
 tests are in the preprint's companion archive.
 
 ## Additional checks for Example C.4
