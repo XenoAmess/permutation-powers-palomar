@@ -151,3 +151,17 @@ bound for the search length. It handles any residual integer having
 exactly the prime support outside U. The construction of compatible
 residues and the passage from the original permutation to these
 arithmetic inputs remain separate obligations.
+
+## Logarithmic growth of the two optimal windows
+
+The Scale configuration checks the original permutation predicates and
+both least windows. For m at least 2^56 the two logarithms lie between
+sqrt(m log m)/64 and 701 sqrt(m log m). The realization of the lower
+estimate uses a primorial and an explicit bound for Chebyshev's theta.
+The constants suffice for the asymptotic assertion and are not optimized.
+
+The Reduction configuration covers the simultaneous congruences,
+aggregation by prime and the transfer to the original forbidden lists.
+The PowerTests module under Analytic copies the original standard
+library proof bundle byte for byte. The two proofs use the same
+pinned Lean compiler.

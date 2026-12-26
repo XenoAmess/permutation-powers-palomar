@@ -1,0 +1,20 @@
+{
+  "challenge_module": "ScaleStatement",
+  "solution_module": "WindowEstimate",
+  "theorem_names": [
+    "Delay.minimum",
+    "Landau.maximum",
+    "WindowEstimate.comparison",
+    "WindowEstimate.least",
+    "WindowEstimate.logarithms",
+    "WindowEstimate.lower",
+    "WindowEstimate.primorial",
+    "WindowEstimate.theta",
+    "WindowEstimate.upper"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

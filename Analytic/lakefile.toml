@@ -8,4 +8,4 @@ rev = "v4.37.1"
 
 [[lean_lib]]
 name = "PowerAnalysis"
-roots = ["PowerAnalysis", "Challenge", "RateStatement", "Rates", "SeriesStatement", "RealizePole", "BenefitStatement", "Benefit", "IntervalSieveStatement", "IntervalSieve", "LargeStatement", "LargeClasses", "PrimeBudgetStatement", "PrimeBudget"]
+roots = ["PowerAnalysis", "Challenge", "RateStatement", "Rates", "SeriesStatement", "RealizePole", "BenefitStatement", "Benefit", "IntervalSieveStatement", "IntervalSieve", "LargeStatement", "LargeClasses", "PrimeBudgetStatement", "PrimeBudget", "FixedResidue", "Cluster", "ArithmeticWindow", "WindowEstimate", "PowerTests", "ReductionStatement", "ScaleStatement"]

@@ -1,0 +1,40 @@
+{
+  "challenge_module": "ReductionStatement",
+  "solution_module": "ArithmeticWindow",
+  "theorem_names": [
+    "ArithmeticWindow.assemble",
+    "ArithmeticWindow.bill",
+    "ArithmeticWindow.first",
+    "ArithmeticWindow.piece",
+    "ArithmeticWindow.projection",
+    "ArithmeticWindow.shifted",
+    "Cluster.avoid",
+    "Cluster.collect",
+    "Cluster.few",
+    "Cluster.fit_add",
+    "Cluster.projects",
+    "Cluster.survive",
+    "Cluster.total_mass",
+    "Cluster.weight",
+    "FixedResidue.active",
+    "FixedResidue.coincidence",
+    "FixedResidue.common",
+    "FixedResidue.coprime",
+    "FixedResidue.decompose",
+    "FixedResidue.join",
+    "FixedResidue.lift",
+    "FixedResidue.one_class",
+    "FixedResidue.one_projection",
+    "FixedResidue.positive",
+    "FixedResidue.prescribe",
+    "FixedResidue.protect",
+    "FixedResidue.support",
+    "FixedResidue.supported",
+    "FixedResidue.unit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
