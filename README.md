@@ -200,3 +200,19 @@ their products and sums, and the three coefficient regimes. It proves
 the positive leading asymptotic for the generating series in equation
 (9) at y = 1, including finite exceptions and exceptions with a tail.
 The inputs at this stage are formal power series.
+
+## Growth and the spectrum of rates
+
+The Spectrum check starts with the original enumeration of permutations
+by size and cycles. It sums over the cycle count and eliminates the
+self-loops by a formal power series identity. The recursion uses the
+rank of the reachable accepting state. Best specifies a maximum over
+all strict paths and requires that it be attained.
+
+Growth.exponential and Growth.remaining prove the three cases in
+Corollary B.2. SpectrumLimit.spectrum characterizes the limits of the
+nth roots above one. SpectrumLimit.arbitrary gives each specified
+power of n for the original counts. The family in the construction
+satisfies the exponent bound and is effective. The normalization in
+Attain.Growth is r^n a_n / n^h, so h there corresponds to h+1 layers
+in equation (9).
