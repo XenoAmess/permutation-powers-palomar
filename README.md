@@ -181,3 +181,14 @@ the open interval (-k,k), including empty sets and sets of size k.
 The proof translates negative residues and pads each nonempty list
 by duplicate tests. This gives a total cost at most 2m and proves
 the claimed order of growth with explicit constant 1400.
+
+## Leading coefficients and coefficient transfer
+
+Leading checks the pole order of a finite sum of strict path weights.
+The hypotheses allow an empty loop alphabet and a finite or infinite
+edge alphabet. The maximum counts critical loops and critical tails.
+Transfer proves coefficient asymptotics for any formal series satisfying
+a polynomial identity with a power of 1-X and a denominator nonzero
+on the closed unit disk. It also gives the exact eventual polynomial
+when the extra denominator is one. These are general lemmas for
+Appendices B and C.

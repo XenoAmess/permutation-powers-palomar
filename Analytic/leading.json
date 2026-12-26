@@ -1,0 +1,21 @@
+{
+  "challenge_module": "LeadingStatement",
+  "solution_module": "Leading",
+  "theorem_names": [
+    "Leading.edge",
+    "Leading.lift",
+    "Leading.loop",
+    "Leading.maximum",
+    "Leading.multiply",
+    "Leading.path_order",
+    "Leading.pole",
+    "Leading.product",
+    "Leading.reciprocal",
+    "Leading.regular"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
