@@ -12,6 +12,7 @@ on:
           - Formula
           - Scan
           - Rows
+          - Table
       request_id:
         required: true
         type: string

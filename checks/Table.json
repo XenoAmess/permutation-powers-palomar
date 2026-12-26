@@ -1,0 +1,39 @@
+{
+  "challenge_module": "Statements.Table",
+  "solution_module": "Proofs.Table",
+  "theorem_names": [
+    "Delay.minimum",
+    "Exclude.assemble",
+    "Exclude.band_spec",
+    "Exclude.base_spec",
+    "Exclude.branches",
+    "Exclude.cache_eq",
+    "Exclude.largest_bound",
+    "Exclude.mask_spec",
+    "Exclude.profile",
+    "Exclude.sound",
+    "Exclude.upper",
+    "Landau.maximum",
+    "TableOne.candidates",
+    "TableOne.row1",
+    "TableOne.row10",
+    "TableOne.row11",
+    "TableOne.row12",
+    "TableOne.row13",
+    "TableOne.row14",
+    "TableOne.row15",
+    "TableOne.row2",
+    "TableOne.row3",
+    "TableOne.row4",
+    "TableOne.row5",
+    "TableOne.row6",
+    "TableOne.row7",
+    "TableOne.row8",
+    "TableOne.row9"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

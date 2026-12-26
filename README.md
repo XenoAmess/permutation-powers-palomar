@@ -80,3 +80,19 @@ matching against classical pattern containment, and checks the displayed
 lower bounds on H by testing each witness at every earlier positive exponent
 and at the claimed first hit. The individual exclusions required for the
 middle row's upper bounds are a separate verification task.
+
+## Exact table values
+
+The Table configuration extends Rows and proves the three displayed
+quantities jointly at every length from 1 to 15, and the three candidates
+and residues for the length-15 example. It uses the same implication
+from first hits to covering assignments as the scan check.
+
+Each mask stores successful exponents in bits 0 to 255. At a node we
+select a surviving exponent z no greater than the proposed bound B.
+It is large enough that a block of selected size k failing at z must
+have length less than k+z. All such choices are tested. Intersecting
+masks keeps every possible later first hit and every earlier exponent
+still in need of exclusion. The proof verifies the bit operations,
+bounds, branch rule and all finite checks in the kernel. No correctness
+assumption on a Python implementation or a native evaluator is used.

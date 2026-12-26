@@ -31,7 +31,7 @@ sources:
     relationship: background
     note: "The root class and problem are from this work. The decomposition is reproved."
 status:
-  scope: "The original two checks cover the public v1 Lean theorems. Formula adds the coefficient identity in Example C.4. Scan adds the Section 6 reduction. Rows checks the two partition maxima and all lower witnesses. See README.md for limitations."
+  scope: "The original two checks cover the public v1 Lean theorems. Formula adds the coefficient identity in Example C.4. Scan adds the Section 6 reduction. Rows checks the two partition maxima and all lower witnesses. Table proves all three rows. See README.md for limitations."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]
