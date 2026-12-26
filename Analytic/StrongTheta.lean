@@ -3,7 +3,7 @@ Adapted from Left to Solve, Apache-2.0.
 Copyright 2026 Guillaume Baud and the Left to Solve contributors.
 Source: https://github.com/lefttosolve2/open-math-agents/blob/b8874927eda292dcb6dfefe1f74c44821ac5c4b3/proofs/Erdos67.erdos_67.R2.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H4.R1.H1.R1.H1.R1.H1.lean
 Changes: module boundary, removal of OMA imports, new terminal declaration,
-and Mathlib v4.37.1 compatibility.
+Mathlib v4.37.1 compatibility and shorter arithmetic certificates for replay.
 -/
 module
 public import Mathlib
@@ -1071,7 +1071,7 @@ lemma ą :
       Ť (s - 1) ((s - 1)⁻¹ + g s), ← Ŗ, 𝔨 _ hζnz]
   field_simp [hs1]; ring
 lemma Ć {t : ℝ} (ű : 3 ≤ t) : 1 < ŏ t :=
-  (Real.lt_log_iff_exp_lt (by grind)).mpr (by grind [Real.exp_one_lt_d9])
+  (Real.lt_log_iff_exp_lt (by linarith only [ű])).mpr (by linarith only [ű, Real.exp_one_lt_d9])
 open MeasureTheory in
 lemma ć (T : ℝ) :
     ∃ (σ : ℝ) (_ : σ < 1), ∀ (t : ℝ) (_ : |t| ≤ T)
@@ -2125,7 +2125,7 @@ lemma į :
       rw [Κ, 𝓭, 𝓻] at ŷ
       rcases lt_abs.mp ŷ with _ | _ <;> grind
     have Ο : 1 / (1 + δ - ρ.re) ≤ 4 := by rw [𝔮 (by grind [Β.1])]; grind [Β.1]
-    have Χ : 4 ≤ 7 * ŏ |t| := by grind [𝓱 zero_lt_two Μ, log_two_gt_d9]
+    have Χ : 4 ≤ 7 * ŏ |t| := by linarith only [𝓱 zero_lt_two Μ, log_two_gt_d9]
     grind
 lemma İ :
     ∃ (C : ℝ), C ≥ 1 ∧
@@ -2157,7 +2157,7 @@ lemma ĳ : ∃ (E : ℝ), E ∈ Ioo (0 : ℝ) (1 / 14 : ℝ) ∧
   have Υ : 1 ≤ D := by linarith
   refine ⟨(14 * D)⁻¹, ⟨by positivity, by rw [𝔉, inv_lt_inv₀ (by linarith) (by norm_num)]; linarith⟩,
     λ ρ ų σ Ž t Β Α ↦ ?_⟩
-  have Ε : 0.6 < ŏ |t| := by grind [𝓱 zero_lt_two Α, log_two_gt_d9]
+  have Ε : 0.6 < ŏ |t| := by linarith only [𝓱 zero_lt_two Α, log_two_gt_d9]
   let δ : ℝ := 1 / (2 * D * ŏ |t|)
   have Ź : δ ∈ Ioo 0 1 := ⟨by positivity, (div_lt_one (by positivity)).mpr (by nlinarith)⟩
   have ź (k : ℝ) : Summable (λ n ↦ (Ὣ n : ℂ) / (n : ℂ) ^ (1 + (δ : ℂ) + k * I * t)) :=
@@ -2232,7 +2232,7 @@ lemma ķ : ∀ (t : ℝ),
       Ķ t < (1 : ℝ) / 9 := by
   intro t ű
   rw [Ķ, div_lt_div_iff₀ (𝓰 (by grind)) (ofNat_pos'), Ř]
-  exact ť (by grind [Ĵ.2, log_two_gt_d9]) (𝓱 zero_lt_two ű)
+  exact ť (by linarith only [Ĵ.2, log_two_gt_d9]) (𝓱 zero_lt_two ű)
 lemma ĸ :
     ∃ (C : ℝ), C > 0 ∧
       ∀ (t : ℝ), |t| ≥ 2 → ∀ (z : ℂ), (ų : t = z.im) → (Ų : z.re ∈ Icc (1 - Ķ t / 3) (3 / 2)) →
@@ -2369,7 +2369,7 @@ lemma Ŀ : ∃ (C : ℝ) (_ : 0 < C),
     · nth_rewrite 1 [← ũ ŵ, ← ũ 1, ← sq]
       refine ŕ (Ů _ _) ?_ (𝔁 _) ?_
       · rw [one_pow, rpow_ofNat, one_le_sq_iff_one_le_abs, 𝓴 (𝓰 (by grind)), le_log_iff_exp_le (by grind)]
-        grind [exp_one_lt_d9]
+        linarith only [Ÿ, exp_one_lt_d9]
       · grind [Ů Ŷ ŵ]
 end
 
