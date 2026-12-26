@@ -1,0 +1,21 @@
+{
+  "challenge_module": "PrimeBudgetStatement",
+  "solution_module": "PrimeBudget",
+  "theorem_names": [
+    "PrimeBudget.budget",
+    "PrimeBudget.combine",
+    "PrimeBudget.counting",
+    "PrimeBudget.depth",
+    "PrimeBudget.enlarge",
+    "PrimeBudget.four",
+    "PrimeBudget.modulus",
+    "PrimeBudget.power",
+    "PrimeBudget.select",
+    "PrimeBudget.sizes"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -141,3 +141,13 @@ the stated power of m+1. It allows at most m further forbidden residue
 classes of moduli greater than 16m². Each class is charged only after
 the noncoprime sieve primes have been removed. This is the finite sieve
 step of Theorem 5.1, conditional on its list and parameter hypotheses.
+
+## Prime selection and parameter bounds
+
+PrimeBudget.select proves the finite selection and growth budget for
+large tests with m at least 256. It bounds the number of added primes,
+prescribes the prime-power levels, and proves the explicit exponential
+bound for the search length. It handles any residual integer having
+exactly the prime support outside U. The construction of compatible
+residues and the passage from the original permutation to these
+arithmetic inputs remain separate obligations.
