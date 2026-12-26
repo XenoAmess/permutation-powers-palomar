@@ -1,0 +1,17 @@
+{
+  "challenge_module": "RateStatement",
+  "solution_module": "Rates",
+  "theorem_names": [
+    "Rates.disk",
+    "Rates.increasing",
+    "Rates.order",
+    "Rates.root",
+    "Rates.simple",
+    "Rates.strict"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

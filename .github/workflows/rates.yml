@@ -1,0 +1,26 @@
+name: Roots and orders Palomar preflight
+run-name: v1 ${{ inputs.group }} · ${{ inputs.request_id }}
+on:
+  workflow_dispatch:
+    inputs:
+      group:
+        required: true
+        type: choice
+        options:
+          - Rates
+      request_id:
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: ${{ inputs.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"Analytic","formalization_metadata_path":"Analytic/rates.yaml","comparator_config_path":"Analytic/rates.json","authorization_relationship":"I am a responsible author or maintainer"}'

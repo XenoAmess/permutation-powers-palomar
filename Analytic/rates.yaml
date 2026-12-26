@@ -1,0 +1,41 @@
+version: v0.4
+project:
+  name: Finite Tests for Pattern Avoidance in Powers of Permutations
+  description: "Positive roots of loop polynomials, their location and multiplicity, and the pole order of the realization formula."
+  authors:
+    - name: Jin Xu
+      github: XenoAmess
+      orcid: "0009-0006-3097-0405"
+  responsible_maintainers: ["Jin Xu"]
+  license: MIT
+classification:
+  arxiv: [math.CO, math.NT]
+  msc2020: [05A05, 05A15, 11N36]
+sources:
+  - title: Finite Tests for Pattern Avoidance in Powers of Permutations
+    id: "https://doi.org/10.5281/zenodo.25646111"
+    authors: ["Jin Xu"]
+    type: article
+    relationship: formalizes
+    location: "Preprint v1. Corollaries B.2 and C.3, equation (9)."
+    author_endorsement: participated
+    license: CC-BY-4.0
+  - title: Pattern avoidance in compositions and powers of permutations
+    id: "https://doi.org/10.46298/dmtcs.17199"
+    authors: ["Kassie Archer", "Noel Bourne"]
+    relationship: background
+    note: "The root class and problem are from this work. The decomposition is reproved."
+status:
+  scope: "Roots and orders only. No coefficient asymptotics."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+automation:
+  methods:
+    - method: agent
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.37.1 with Mathlib v4.37.1. AI assisted with literature searches, discovery, proofs, code, checking and writing."
+review:
+  status: agent-reviewed
+  notes: "Local Lean replay and axiom checks. Challenge modules contain statement placeholders. The solution contains no placeholders. Independent human verification is pending."

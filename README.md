@@ -61,3 +61,13 @@ product bound and cap on candidate block sizes hold for the same partition.
 Replacing masks by maximal supersets preserves a cover. The branching
 equivalence holds for any uncovered exponent, with multiplicities retained.
 No computation of all entries of Table 1 is asserted by this check.
+
+## Loop polynomials
+
+The Rates check in Analytic establishes the unique positive root for
+nontrivial alphabets containing one, strict comparison under inclusion,
+the closed disk exclusion over the complex numbers, simplicity at the
+real root, and order exactly h for the pole in (9) at y = 1. RateStatement
+is the input specification and Rates is the solution. General path sums,
+coefficient asymptotics and the full growth spectrum remain outside this
+check.
