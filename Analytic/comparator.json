@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PowerAnalysis",
+  "theorem_names": [
+    "MixedPole.double",
+    "MixedPole.example_C4",
+    "MixedPole.root",
+    "MixedPole.simple"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Statements.Formula",
+  "solution_module": "Proofs.Formula",
+  "theorem_names": [
+    "Delay.minimum",
+    "Descents.least",
+    "Landau.maximum",
+    "MixedFormula.fraction",
+    "MixedFormula.transfer",
+    "MixedFormula.two_rows"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -8216,3 +8216,127 @@ theorem compress {m e : Nat} {σ : Nat → Nat} {w : List Nat}
 
 end PowerTests
 end
+
+section
+namespace MixedFormula
+open Model Series
+
+def step (s d : Nat) : Nat :=
+  if d ∈ [1,2,5] then s else if d ∈ [3,9,10] then min (s+1) 2 else 2
+
+def accept (s : Nat) : Prop := s < 2
+
+private theorem state (w : List Nat) (s : Nat) :
+    accept (w.foldl step s) ↔
+      (∀ d ∈ w, d ∈ [1,2,5] ∨ Mixed.exceptional d) ∧
+      s + Realize.count Mixed.exceptional w < 2 := by
+  induction w generalizing s with
+  | nil => simp [accept,Realize.count]
+  | cons d w ih =>
+    rw [List.foldl_cons,ih,Realize.count_cons,List.forall_mem_cons]
+    by_cases h : d ∈ [1,2,5]
+    · have no : ¬ Mixed.exceptional d := by
+        simp [Mixed.exceptional] at *;omega
+      simp [step,h,no]
+    · by_cases g : Mixed.exceptional d
+      · have k : d ∈ [3,9,10] := g
+        simp only [step,h,g,k,ite_true,ite_false,or_true,true_and]
+        exact and_congr_right' (by omega)
+      · have k : d ∉ [3,9,10] := g
+        simp only [step,h,g,k,ite_false,or_self,false_and]
+        grind
+
+noncomputable def F (s : Nat) : Seq := Series.count step accept s
+
+theorem transfer : Enumeration.counts (Realize.family Mixed.t [Mixed.u] 2) = F 0 := by
+  funext n k
+  simp only [Enumeration.counts,Enumeration.enumerate,List.length_map,F,Series.count]
+  congr 1
+  apply List.Perm.length_eq
+  apply (List.perm_ext_iff_of_nodup (Series.words_nodup _ _ _ _ _)
+    (Series.words_nodup _ _ _ _ _)).mpr
+  intro w
+  change w ∈ Enumeration.accepted (Realize.family Mixed.t [Mixed.u] 2) n k ↔ _
+  rw [Enumeration.mem_accepted,Series.mem_words,state,Nat.zero_add]
+  refine and_congr_right (fun hw => ?_)
+  exact and_congr_right' (and_congr_right' (Mixed.exact_chain hw))
+
+private theorem dead : F 2 = zero := by
+  funext n k
+  have empty : Series.words step accept 2 n k = [] := by
+    apply List.eq_nil_iff_forall_not_mem.mpr
+    intro w h
+    have := ((state w 2).mp (Series.mem_words.mp h).2.2.2).2
+    omega
+  simp [F,Series.count,empty,zero]
+
+def D (f : Seq) : Seq := plus (plus (shift 1 1 f) (shift 2 1 f)) (shift 5 1 f)
+def E (f : Seq) : Seq := plus (plus (shift 3 1 f) (shift 9 1 f)) (shift 10 1 f)
+def Q (f : Seq) : Seq := minus f (D f)
+
+private theorem polyE : Poly E := .add (.add (.mono 3 1) (.mono 9 1)) (.mono 10 1)
+private theorem normQ : Normal Q := by
+  refine ⟨.sub .one (.add (.add (.mono 1 1) (.mono 2 1)) (.mono 5 1)),?_⟩
+  intro f
+  simp [Q,D,shift,plus,minus]
+
+private theorem shiftZero (d : Nat) : shift d 1 zero = zero := by
+  funext n k
+  simp [shift,zero]
+
+private theorem trunc (s : Nat) :
+    allParts (fun d => F (step s d)) = pieces (fun d => F (step s d)) 10 := by
+  apply normal_injective (P:=diff) ⟨.sub .one (.mono 1 0),fun _ => by simp [diff,minus,shift]⟩
+  have tail (d : Nat) (hd : 11 ≤ d) : F (step s d) = zero := by
+    rw [show step s d = 2 by simp [step];grind,dead]
+  rw [geometric _ (T:=11) (by decide) (fun d hd => (tail d hd).trans (tail 11 (by decide)).symm)]
+  change plus _ (shift 11 1 (F (step s 11))) = _
+  rw [tail 11 (by decide),shiftZero]
+  funext n k
+  simp [plus,zero]
+
+private theorem letters (s : Nat) :
+    pieces (fun d => F (step s d)) 10 = plus (D (F s)) (E (F (min (s+1) 2))) := by
+  simp [pieces,step,dead,shiftZero]
+  funext n k
+  simp only [D,E,plus,zero]
+  omega
+
+private theorem row (s : Nat) (hs : s < 2) :
+    Q (F s) = plus delta (E (F (min (s+1) 2))) := by
+  have h : F s = plus delta (plus (D (F s)) (E (F (min (s+1) 2)))) := by
+    rw [← letters,← trunc,← show start (accept s) = delta by simp [start,accept,hs]]
+    exact Series.first_part step accept s
+  funext n k
+  have eq := congrFun (congrFun h n) k
+  simp only [Q,minus,plus] at *
+  omega
+
+theorem two_rows :
+    Q (F 1) = delta ∧ Q (F 0) = plus delta (E (F 1)) := by
+  constructor
+  · have H := row 1 (by decide)
+    rw [show min (1+1) 2 = 2 by decide,dead] at H
+    rw [H]
+    funext n k
+    simp [plus,E,shiftZero,zero]
+  · exact row 0 (by decide)
+
+/-- For every bidegree, the permutation counts are the unique solution of
+  (1-y(x+x²+x⁵))² F = 1-y(x+x²+x⁵) + y(x³+x⁹+x¹⁰). -/
+theorem fraction (f : Seq) :
+    f = Enumeration.counts (Realize.family Mixed.t [Mixed.u] 2) ↔
+      Q (Q f) = plus (Q delta) (E delta) := by
+  rw [transfer]
+  have eq : Q (Q (F 0)) = plus (Q delta) (E delta) := by
+    rw [two_rows.2]
+    have distrib (a b : Seq) : Q (plus a b) = plus (Q a) (Q b) := by
+      funext i j
+      simp only [Q,D,minus,plus,shift]
+      split <;> split <;> split <;> omega
+    rw [distrib,Series.commute normQ.1 polyE,two_rows.1]
+  exact ⟨fun h => h.symm ▸ eq,fun h =>
+    normal_injective normQ (normal_injective normQ (h.trans eq.symm))⟩
+
+end MixedFormula
+end

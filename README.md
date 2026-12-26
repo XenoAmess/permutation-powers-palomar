@@ -36,3 +36,19 @@ and the exhaustive computations in Section 6. Neither the standalone checks
 nor a successful mechanical preflight for these declarations would certify
 the outstanding assertions. Code and evidence for the independent numerical
 tests are in the preprint's companion archive.
+
+## Additional checks for Example C.4
+
+The initial archive and proof-index.json describe the original proof snapshot
+at b7bf5956d798641e07c0a69898af456dd721f67c. The supplements concern the same
+published example. They leave the paper and the archived source files intact.
+
+* Formula compares the two state equations and their elimination with the
+  permutation counts in every bidegree. The polynomial operator Q acts by
+  multiplication by 1 - y(x + x^2 + x^5). Three shared existence statements
+  support choice.
+* The separate project in Analytic uses Lean and Mathlib v4.37.1. Run
+  lake exe cache get and lake build there. Challenge.lean is the input
+  specification. PowerAnalysis.lean proves that the specialization at y = 1
+  has meromorphic order -2 at a positive real root in (0,1).
+  This check includes no asymptotic coefficient estimates.

@@ -9,6 +9,7 @@ on:
         options:
           - Windows
           - Enumeration
+          - Formula
       request_id:
         required: true
         type: string
