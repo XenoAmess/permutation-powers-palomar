@@ -1,7 +1,7 @@
 version: v0.4
 project:
   name: Finite Tests for Pattern Avoidance in Powers of Permutations
-  description: "A positive real zero, its order, and the exact double pole in Example C.4."
+  description: "Positive roots of loop polynomials, their location and multiplicity, the pole order of the realization formula and Example C.4."
   authors:
     - name: Jin Xu
       github: XenoAmess
@@ -17,7 +17,7 @@ sources:
     authors: ["Jin Xu"]
     type: article
     relationship: formalizes
-    location: "Preprint v1. Example C.4, pole at y = 1."
+    location: "Preprint v1. Corollaries B.2 and C.3, equation (9), Example C.4."
     author_endorsement: participated
     license: CC-BY-4.0
   - title: Pattern avoidance in compositions and powers of permutations
@@ -26,7 +26,7 @@ sources:
     relationship: background
     note: "The root class and problem are from this work. The decomposition is reproved."
 status:
-  scope: "Example C.4, univariate pole statement only."
+  scope: "Roots and orders in B.2, C.3 and Example C.4. No coefficient asymptotics."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]
