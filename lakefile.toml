@@ -4,4 +4,4 @@ defaultTargets = ["PowerTests"]
 
 [[lean_lib]]
 name = "PowerTests"
-roots = ["PowerTests", "Statements.Windows", "Statements.Enumeration", "Proofs.Windows", "Proofs.Enumeration", "Statements.Formula", "Proofs.Formula", "Statements.Scan", "Proofs.Scan"]
+roots = ["PowerTests", "Statements.Windows", "Statements.Enumeration", "Proofs.Windows", "Proofs.Enumeration", "Statements.Formula", "Proofs.Formula", "Statements.Scan", "Proofs.Scan", "Statements.Rows", "Proofs.Rows"]

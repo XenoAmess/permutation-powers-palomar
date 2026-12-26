@@ -71,3 +71,12 @@ real root, and order exactly h for the pole in (9) at y = 1. RateStatement
 is the input specification and Rates is the solution. General path sums,
 coefficient asymptotics and the full growth spectrum remain outside this
 check.
+
+## Table 1, partition maxima and lower bounds
+
+The Rows configuration checks both partition maxima for every size from
+1 through 15. It proves the correctness of executable longest-prefix
+matching against classical pattern containment, and checks the displayed
+lower bounds on H by testing each witness at every earlier positive exponent
+and at the claimed first hit. The individual exclusions required for the
+middle row's upper bounds are a separate verification task.

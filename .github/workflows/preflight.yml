@@ -11,6 +11,7 @@ on:
           - Enumeration
           - Formula
           - Scan
+          - Rows
       request_id:
         required: true
         type: string
