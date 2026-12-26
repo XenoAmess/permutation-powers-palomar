@@ -25,14 +25,14 @@ sources:
     authors: ["Kassie Archer", "Noel Bourne"]
     relationship: background
     note: "The root class and problem are from this work. The decomposition is reproved."
-  - title: Left to Solve, Erdos687 FGKMT R2 and H1 to H4
+  - title: Left to Solve, Erdos687 FGKMT R2, H1 to H4, and the Erdos67 prime number theorem
     id: "https://github.com/lefttosolve2/open-math-agents/tree/b8874927eda292dcb6dfefe1f74c44821ac5c4b3"
     authors: ["Guillaume Baud and the Left to Solve contributors"]
     relationship: background
     license: Apache-2.0
-    note: "Third-party Apache-2.0 sources. Adapted Lean proofs in FullCoverBase and FullCoverH1 through H4. See their source headers, NOTICE.oma and LICENSE.oma."
+    note: "Third-party Apache-2.0 sources. Adapted Lean proofs in FullCoverBase, FullCoverH1 through H4 and StrongTheta. See their source headers, NOTICE.oma and LICENSE.oma."
 status:
-  scope: "Landau asymptotic for the cycle-order maximum in Corollary 4.7. The separate local comparison is outside this check."
+  scope: "The prime number theorem with log-power error and enough primes in two short intervals for the local comparison in Corollary 4.7."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]

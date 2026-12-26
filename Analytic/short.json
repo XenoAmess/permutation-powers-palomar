@@ -1,0 +1,18 @@
+{
+  "challenge_module": "ShortStatement",
+  "solution_module": "ShortLive",
+  "theorem_names": [
+    "PrimeError.bound",
+    "ShortLive.stock",
+    "ShortPrimes.interval",
+    "ShortPrimes.slow",
+    "ShortPrimes.supply",
+    "ShortPrimes.theta_estimate",
+    "ShortPrimes.uniform"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

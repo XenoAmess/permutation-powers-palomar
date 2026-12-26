@@ -252,3 +252,13 @@ Order proves the prime-power cost characterization of the original
 cycle-order maximum, the asymptotic mass of the primes up to a cutoff,
 and the upper and lower bounds giving log g(m) ~ sqrt(m log m).
 The local estimate is a separate question.
+
+## Primes on both sides of a threshold
+
+Short proves that for all sufficiently large real x one can choose
+at least 200 log x primes in each of two intervals just below and
+above x. The proof uses the bound for the Chebyshev psi error with
+logarithm exponent 45. StrongTheta adapts the
+[Left to Solve proof for Erdos67](https://github.com/lefttosolve2/open-math-agents/tree/b8874927eda292dcb6dfefe1f74c44821ac5c4b3)
+identified in its header, under the [Apache License 2.0](Analytic/LICENSE.oma)
+and [upstream notices](Analytic/NOTICE.oma).
