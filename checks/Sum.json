@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Statements.Sum",
+  "solution_module": "Proofs.Sum",
+  "theorem_names": [
+    "Delay.minimum",
+    "Descents.least",
+    "Landau.maximum",
+    "PowersGF.commute",
+    "PowersGF.formula",
+    "PowersGF.fraction",
+    "PowersGF.injective",
+    "PowersGF.realization",
+    "PowersGF.recurrence",
+    "PowersGF.transfer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

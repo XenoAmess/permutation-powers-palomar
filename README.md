@@ -96,3 +96,12 @@ masks keeps every possible later first hit and every earlier exponent
 still in need of exclusion. The proof verifies the bit operations,
 bounds, branch rule and all finite checks in the kernel. No correctness
 assumption on a Python implementation or a native evaluator is used.
+
+## Realization series
+
+The Sum configuration checks equation (9) coefficient by coefficient, for
+both size and number of cycles. Y(A) is multiplication by the sum of y x^d
+over positive lengths d in A. The j-th summand is uniquely characterized
+by multiplying by (1 - Y(D))^(j+1). The exceptional alphabet may be
+infinite. The result applies uniformly to every h in the realizing family.
+This is a formal power series identity, independent of the asymptotic step.
