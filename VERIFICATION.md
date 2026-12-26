@@ -38,7 +38,7 @@ The solutions contain the proofs.
 |Theorem 4.1|322–369|[Enumeration](#enumeration), [Windows](#windows)|
 |Theorem 4.2|371–410|[Enumeration](#enumeration), [Formula](#formula), [Primes](#primes), [Sum](#sum), [Windows](#windows)|
 |Lemma 4.3|412–440|[Windows](#windows)|
-|Theorem 4.4 and the following inequality|442–477|[Windows](#windows)|
+|Theorem 4.4 and the following inequality|442–477|[Windows](#windows), [Phase](#phase)|
 |Example 4.5|478–487|[Windows](#windows)|
 |Corollary 4.6|488–497|[Windows](#windows)|
 |Corollary 4.7|499–556, 769–772|[Afterword](#afterword), [Benefit](#benefit), [Coverage](#coverage), [Fgkmt](#fgkmt), [Final](#final), [Gain](#gain), [LocalBound](#localbound), [Order](#order), [Pnt](#pnt), [Primes](#primes), [Short](#short), [Windows](#windows)|
@@ -64,7 +64,7 @@ Lemma 2.1. Theorem 3.1 includes the reduction for ultimately periodic sets.
 
 ## Full mechanical checks
 
-Each run below returned pass. The 35 configurations name 757 distinct targets,
+Each run below returned pass. The 36 configurations name 759 distinct targets,
 including the existence lemma used to define the order maximum. The index gives
 the SHA-256 digest of each mechanical report and the exact source revision.
 Six passing reports flagged the preferred challenge size of 32 KiB or 300
@@ -107,6 +107,12 @@ lines. These review-size warnings are recorded in the index.
 |<a id="afterword"></a>Afterword|[db97c56a](https://github.com/XenoAmess/permutation-powers-palomar/blob/db97c56a9d430e8e0f3e4f5334f0476fc67907c7/Analytic/afterword.json)|3|[51922290329](https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51922290329)|
 |<a id="batches"></a>Batches|[8bc22cb9](https://github.com/XenoAmess/permutation-powers-palomar/blob/8bc22cb9c1f984e91970433cd54c48a9cc119c2c/Analytic/batches.json)|5|[51922539134](https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51922539134)|
 |<a id="fourthroot"></a>FourthRoot|[e3d2e11a](https://github.com/XenoAmess/permutation-powers-palomar/blob/e3d2e11a7bb84d0001f996a8c5145616e4e58f74/Analytic/fourthroot.json)|6|[51922915711](https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51922915711)|
+|<a id="phase"></a>Phase|[8092128f](https://github.com/XenoAmess/permutation-powers-palomar/blob/8092128f0d020587b460a4b63d19299f25caf5e2/checks/Phase.json)|3|[51927083282](https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51927083282)|
+
+The Phase check supplements the original Windows check of Theorem 4.4.
+The earlier statement exported an existential choice of phase. The new
+statements prove uniqueness in [1,P] and the first hit at the prescribed
+representative of Rb modulo P, with the resulting lower bound for H.
 
 The local grouping covers mathematical results. Timings, statements about
 software use, historical attributions and open questions are outside it.

@@ -468,7 +468,8 @@
       "Coverage",
       "LocalBound",
       "Final",
-      "FourthRoot"
+      "FourthRoot",
+      "Phase"
     ],
     "Delay.on_diag": [
       "Windows"
@@ -2317,6 +2318,12 @@
     ],
     "WindowEstimate.upper": [
       "Scale"
+    ],
+    "Transfer.prescribed": [
+      "Phase"
+    ],
+    "Transfer.representative": [
+      "Phase"
     ]
   },
   "checks": {
@@ -2644,6 +2651,15 @@
       "count": 6,
       "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51922915711",
       "report_sha256": "bc7ae8a7af7a5dfd0047bd510293e7006f52f03df25c3a402f97265f5c674a33",
+      "status": "pass",
+      "warnings": []
+    },
+    "Phase": {
+      "commit": "8092128f0d020587b460a4b63d19299f25caf5e2",
+      "config": "checks/Phase.json",
+      "count": 3,
+      "link": "https://github.com/XenoAmess/permutation-powers-palomar/actions/runs/51927083282",
+      "report_sha256": "10e61c23c137ecd3d91aa724c11410f630ed85c87615e8358ea310569fc75060",
       "status": "pass",
       "warnings": []
     }
@@ -3098,6 +3114,12 @@
         ],
         "Descents.spaced": [
           "Windows"
+        ],
+        "Transfer.prescribed": [
+          "Phase"
+        ],
+        "Transfer.representative": [
+          "Phase"
         ]
       }
     },

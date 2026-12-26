@@ -12,10 +12,10 @@ terms. This distinction is essential for the Jacobsthal and spacing statements.
 [Results, configurations and run links](VERIFICATION.md) · [Declaration index](verification-index.json)
 
 The checks cover all 33 groups of mathematical results in preprint v1.
-Start with the index for the exact revision of each proof. The 35 full
+Start with the index for the exact revision of each proof. The 36 full
 mechanical preflights include the analytic bounds, growth and table checks.
 The verification notes below follow the development in chronological order.
-The proof source is unchanged from [the last proof commit](https://github.com/XenoAmess/permutation-powers-palomar/tree/e3d2e11a7bb84d0001f996a8c5145616e4e58f74).
+The proof source is unchanged from [the last proof commit](https://github.com/XenoAmess/permutation-powers-palomar/tree/8092128f0d020587b460a4b63d19299f25caf5e2).
 
 ## Original verification scope
 
