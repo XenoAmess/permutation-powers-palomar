@@ -10,6 +10,7 @@ on:
           - Windows
           - Enumeration
           - Formula
+          - Scan
       request_id:
         required: true
         type: string

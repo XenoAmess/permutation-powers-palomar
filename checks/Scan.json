@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Statements.Scan",
+  "solution_module": "Proofs.Scan",
+  "theorem_names": [
+    "Masks.branch",
+    "Masks.cap",
+    "Masks.first_cover",
+    "Masks.piece",
+    "Masks.retain",
+    "Masks.upper",
+    "PrefixScan.advance",
+    "PrefixScan.correct",
+    "PrefixScan.cut_iff",
+    "PrefixScan.discard",
+    "PrefixScan.exists_furthest"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

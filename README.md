@@ -52,3 +52,12 @@ published example. They leave the paper and the archived source files intact.
   specification. PowerAnalysis.lean proves that the specialization at y = 1
   has meromorphic order -2 at a positive real root in (0,1).
   This check includes no asymptotic coefficient estimates.
+
+## Section 6
+
+The Scan configuration proves correctness of the longest-prefix scan and
+a necessary condition for a first hit. For every occurrence the length sum,
+product bound and cap on candidate block sizes hold for the same partition.
+Replacing masks by maximal supersets preserves a cover. The branching
+equivalence holds for any uncovered exponent, with multiplicities retained.
+No computation of all entries of Table 1 is asserted by this check.
