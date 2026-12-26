@@ -1,0 +1,18 @@
+{
+  "challenge_module": "PntStatement",
+  "solution_module": "Assembled",
+  "theorem_names": [
+    "Assembled.corollary_reduction",
+    "Assembled.count",
+    "Assembled.prime_number",
+    "Assembled.theta",
+    "Delay.minimum",
+    "Landau.maximum",
+    "Primorial.least"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

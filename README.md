@@ -225,3 +225,9 @@ theorem for theta and the prime count, the asymptotic for Landau's
 function, the uniform benefit inequalities, and the full residue-class
 covering bound. The hypotheses remain open in this proof package.
 PrimeInputs.full gives both lower bounds conditional on these inputs.
+
+## Prime number theorem inputs
+
+Pnt discharges the two prime number theorem limits using the pinned
+Mathlib version. Assembled.corollary_reduction retains three hypotheses
+about Landau's function, the local bound and full residue coverage.
