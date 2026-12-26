@@ -1,0 +1,17 @@
+{
+  "challenge_module": "CoverageStatement",
+  "solution_module": "FullCoverage",
+  "theorem_names": [
+    "Delay.minimum",
+    "FullCoverage.covered",
+    "FullCoverage.reduction",
+    "FullCoverage.verified",
+    "Landau.maximum",
+    "Primorial.least"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

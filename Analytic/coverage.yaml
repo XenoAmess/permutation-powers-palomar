@@ -1,0 +1,46 @@
+version: v0.4
+project:
+  name: Finite Tests for Pattern Avoidance in Powers of Permutations
+  description: "Full residue coverage and its application to Corollary 4.7. The coverage proof was adapted from Left to Solve."
+  authors:
+    - name: Jin Xu
+      github: XenoAmess
+      orcid: "0009-0006-3097-0405"
+  responsible_maintainers: ["Jin Xu"]
+  license: MIT AND Apache-2.0
+classification:
+  arxiv: [math.CO, math.NT]
+  msc2020: [05A05, 05A15, 11N36]
+sources:
+  - title: Finite Tests for Pattern Avoidance in Powers of Permutations
+    id: "https://doi.org/10.5281/zenodo.25646111"
+    authors: ["Jin Xu"]
+    type: article
+    relationship: formalizes
+    location: "Preprint v1, Corollary 4.7."
+    author_endorsement: participated
+    license: CC-BY-4.0
+  - title: Pattern avoidance in compositions and powers of permutations
+    id: "https://doi.org/10.46298/dmtcs.17199"
+    authors: ["Kassie Archer", "Noel Bourne"]
+    relationship: background
+    note: "The root class and problem are from this work. The decomposition is reproved."
+  - title: Left to Solve, Erdos687 FGKMT R2 and H1 to H4
+    id: "https://github.com/lefttosolve2/open-math-agents/tree/b8874927eda292dcb6dfefe1f74c44821ac5c4b3"
+    authors: ["Guillaume Baud and the Left to Solve contributors"]
+    relationship: background
+    note: "Adapted Lean proofs in FullCoverBase and FullCoverH1 through H4. See their source headers, NOTICE.oma and LICENSE.oma."
+status:
+  scope: "Residue coverage and the reduction to two Landau estimates. The Landau estimates are hypotheses."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+automation:
+  methods:
+    - method: agent
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.37.1 with Mathlib v4.37.1. AI assisted with literature searches, discovery, proofs, code, checking and writing."
+review:
+  status: agent-reviewed
+  notes: "Local Lean replay and axiom checks. Challenge modules contain statement placeholders. The solution contains no placeholders. Independent human verification is pending."

@@ -231,3 +231,17 @@ PrimeInputs.full gives both lower bounds conditional on these inputs.
 Pnt discharges the two prime number theorem limits using the pinned
 Mathlib version. Assembled.corollary_reduction retains three hypotheses
 about Landau's function, the local bound and full residue coverage.
+
+## Full interval coverage
+
+Coverage proves a uniform lower bound with no exceptional integers,
+converts it to the exact residue convention of PrimeInputs.Covered and
+reduces Corollary 4.7 to two remaining estimates for Landau's function.
+
+The files FullCoverBase, FullCoverH1 to FullCoverH4 and their
+statement extracts in FgkmtStatement and CoverageStatement are adapted from the
+[Left to Solve contributors](https://github.com/lefttosolve2/open-math-agents/tree/b8874927eda292dcb6dfefe1f74c44821ac5c4b3). See the source headers
+for file links and credits. They are provided under the
+[Apache License 2.0](Analytic/LICENSE.oma) with the
+[upstream notices](Analytic/NOTICE.oma). The repository's MIT
+license continues to cover the original code for the paper.

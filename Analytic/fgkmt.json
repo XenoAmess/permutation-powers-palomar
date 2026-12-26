@@ -1,0 +1,16 @@
+{
+  "challenge_module": "FgkmtStatement",
+  "solution_module": "FullCoverage",
+  "theorem_names": [
+    "OMA.R_Erdos687_erdos_687_variants_fgkmt_R2.main",
+    "OMA.coverH1",
+    "OMA.coverH2",
+    "OMA.coverH3",
+    "OMA.coverH4"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
