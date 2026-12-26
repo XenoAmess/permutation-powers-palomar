@@ -1,13 +1,13 @@
 version: v0.4
 project:
   name: Finite Tests for Pattern Avoidance in Powers of Permutations
-  description: "Positive roots of loop polynomials, their location and multiplicity, the pole order of the realization formula and Example C.4."
+  description: "Full residue coverage and its application to Corollary 4.7. The coverage proof was adapted from Left to Solve."
   authors:
     - name: Jin Xu
       github: XenoAmess
       orcid: "0009-0006-3097-0405"
   responsible_maintainers: ["Jin Xu"]
-  license: MIT
+  license: MIT AND Apache-2.0
 classification:
   arxiv: [math.CO, math.NT]
   msc2020: [05A05, 05A15, 11N36]
@@ -17,7 +17,7 @@ sources:
     authors: ["Jin Xu"]
     type: article
     relationship: formalizes
-    location: "Preprint v1. Corollaries B.2 and C.3, equation (9), Example C.4."
+    location: "Preprint v1, Corollary 4.7."
     author_endorsement: participated
     license: CC-BY-4.0
   - title: Pattern avoidance in compositions and powers of permutations
@@ -25,8 +25,13 @@ sources:
     authors: ["Kassie Archer", "Noel Bourne"]
     relationship: background
     note: "The root class and problem are from this work. The decomposition is reproved."
+  - title: Left to Solve, Erdos687 FGKMT R2 and H1 to H4
+    id: "https://github.com/lefttosolve2/open-math-agents/tree/b8874927eda292dcb6dfefe1f74c44821ac5c4b3"
+    authors: ["Guillaume Baud and the Left to Solve contributors"]
+    relationship: background
+    note: "Adapted Lean proofs in FullCoverBase and FullCoverH1 through H4. See their source headers, NOTICE.oma and LICENSE.oma."
 status:
-  scope: "Roots and orders in B.2, C.3 and Example C.4. No coefficient asymptotics."
+  scope: "Residue coverage and the reduction to two Landau estimates. The Landau estimates are hypotheses."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]
