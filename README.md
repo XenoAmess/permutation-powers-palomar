@@ -105,3 +105,11 @@ over positive lengths d in A. The j-th summand is uniquely characterized
 by multiplying by (1 - Y(D))^(j+1). The exceptional alphabet may be
 infinite. The result applies uniformly to every h in the realizing family.
 This is a formal power series identity, independent of the asymptotic step.
+
+## Admissible exceptional alphabets
+
+The Series check in Analytic proves convergence and positivity of the
+exceptional-letter series for every admissible alphabet, including the
+infinite complement case. At the positive real root the sum in (9)
+has pole order h for every positive h. This extends the finite-alphabet
+pole computation. Coefficient asymptotics require a further argument.

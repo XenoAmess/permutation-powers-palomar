@@ -1,0 +1,14 @@
+{
+  "challenge_module": "SeriesStatement",
+  "solution_module": "RealizePole",
+  "theorem_names": [
+    "RealizePole.all_orders",
+    "RealizePole.analytic",
+    "RealizePole.orderJ"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
