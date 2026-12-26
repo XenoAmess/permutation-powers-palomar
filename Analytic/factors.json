@@ -1,0 +1,40 @@
+{
+  "challenge_module": "FactorsStatement",
+  "solution_module": "Factors",
+  "theorem_names": [
+    "Factors.clear_linear",
+    "Factors.clear_slope",
+    "Factors.clear_subcritical",
+    "Factors.edge_form",
+    "Factors.eval",
+    "Factors.factor",
+    "Factors.finite",
+    "Factors.loop",
+    "Factors.loop_form",
+    "Factors.loops_id",
+    "Factors.paths",
+    "Factors.power",
+    "Factors.realized",
+    "Factors.rescale",
+    "Factors.root",
+    "Factors.slope_pos",
+    "Factors.tail",
+    "Shape.Clear.mul",
+    "Shape.Clear.ne",
+    "Shape.Clear.one",
+    "Shape.add",
+    "Shape.eventually_poly",
+    "Shape.finite",
+    "Shape.growth",
+    "Shape.multiply",
+    "Shape.poly",
+    "Shape.product",
+    "Shape.sum",
+    "Shape.sum_high"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

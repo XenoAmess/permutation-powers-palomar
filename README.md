@@ -192,3 +192,11 @@ a polynomial identity with a power of 1-X and a denominator nonzero
 on the closed unit disk. It also gives the exact eventual polynomial
 when the extra denominator is one. These are general lemmas for
 Appendices B and C.
+
+## Factors of the path expansion
+
+The Factors configuration verifies the rescaled loop and edge series,
+their products and sums, and the three coefficient regimes. It proves
+the positive leading asymptotic for the generating series in equation
+(9) at y = 1, including finite exceptions and exceptions with a tail.
+The inputs at this stage are formal power series.
