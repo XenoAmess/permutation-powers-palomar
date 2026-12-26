@@ -1,0 +1,16 @@
+{
+  "challenge_module": "BenefitStatement",
+  "solution_module": "Benefit",
+  "theorem_names": [
+    "Benefit.compare",
+    "Benefit.factor",
+    "Benefit.ratio",
+    "Benefit.room",
+    "Benefit.small_step"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

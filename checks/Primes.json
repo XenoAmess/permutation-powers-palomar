@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Statements.Primes",
+  "solution_module": "Proofs.Primes",
+  "theorem_names": [
+    "Delay.minimum",
+    "Descents.least",
+    "Landau.maximum",
+    "Primorial.baseline",
+    "Primorial.coprime",
+    "Primorial.crt",
+    "Primorial.gain",
+    "Primorial.least",
+    "Primorial.longest",
+    "Primorial.mem",
+    "Primorial.translate",
+    "Primorial.unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

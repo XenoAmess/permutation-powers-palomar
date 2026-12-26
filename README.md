@@ -113,3 +113,14 @@ exceptional-letter series for every admissible alphabet, including the
 infinite complement case. At the positive real root the sum in (9)
 has pole order h for every positive h. This extends the finite-alphabet
 pole computation. Coefficient asymptotics require a further argument.
+
+## Primorial intervals and local comparison
+
+Primes proves the exact translation between one-class covers and
+primorial gaps, the connection to Jacobsthal's function, the elementary
+lower bound, and the finite transfer with its size condition. Each
+residue class is written as p dividing r(p) + j.
+
+Benefit checks the local comparison given the explicit benefit bounds
+and estimates in its hypotheses. These are conditional inequalities.
+The external asymptotic estimates in Corollary 4.7 remain open here.
