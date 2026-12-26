@@ -5,8 +5,8 @@ project:
     A Lean development of finite reduction in Av(312,321), the height
     obstruction, progression bounds, the sharp increasing and descent-sum
     windows, the transfer from covered intervals, rational counting and
-    the growth-alphabet criterion. Analytic estimates and exhaustive
-    computations have partial coverage as detailed in the proof index.
+    the growth-alphabet criterion. See the verification index and the
+    supplement for the precise scope of each check.
   authors:
     - name: Jin Xu
       github: XenoAmess
@@ -31,7 +31,7 @@ sources:
     relationship: background
     note: "The root class and problem are from this work. The decomposition is reproved."
 status:
-  scope: "The original two checks cover the public v1 Lean theorems. Formula adds the coefficient identity in Example C.4. Scan adds the Section 6 reduction. Rows checks the two partition maxima and all lower witnesses. Table proves all three rows. Sum checks equation (9). See README.md for limitations."
+  scope: "Phase supplements Theorem 4.4 of v1 with the specified positive representative and the exact first hit."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]

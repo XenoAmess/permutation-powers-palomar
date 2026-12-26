@@ -15,6 +15,7 @@ on:
           - Table
           - Sum
           - Primes
+          - Phase
       request_id:
         required: true
         type: string

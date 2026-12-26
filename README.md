@@ -313,3 +313,12 @@ FourthRoot specializes the integer threshold of PowerTests.quartic.
 With c = 1/256 it gives the real fourth-root lower bound on H and
 the simultaneous upper bound by the maximal partition product.
 The ratio tends to infinity without any input from Corollary 4.7.
+
+## Theorem 4.4 of preprint v1
+
+The original Windows check exports an existential phase for the ordinary
+progression. The Phase supplement makes the choice explicit.
+Transfer.representative proves existence and uniqueness in [1,P].
+Transfer.prescribed takes the representative of Rb modulo P and proves
+the first occurrence at Qz + Ly, its bound by H(n+2r), and strict gain
+over Ly. A zero residue is represented by P.
