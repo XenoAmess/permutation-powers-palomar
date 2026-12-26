@@ -1,0 +1,19 @@
+{
+  "challenge_module": "LargeStatement",
+  "solution_module": "LargeClasses",
+  "theorem_names": [
+    "LargeClasses.cost",
+    "LargeClasses.dvd",
+    "LargeClasses.margin",
+    "LargeClasses.mem_lost",
+    "LargeClasses.prod_bound",
+    "LargeClasses.survivor",
+    "LargeClasses.thin_budget",
+    "LargeClasses.union_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

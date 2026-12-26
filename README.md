@@ -133,3 +133,11 @@ coprime progression. The proof uses a bound for the difference of
 adjacent truncations weighted by a power of two. It proves the constants
 7/8 and 9/8 without an estimate for factorials. The global construction
 of the list and the asymptotic conclusion require additional steps.
+
+## Remaining large classes
+
+LargeClasses.survivor proves the existence of a surviving index below
+the stated power of m+1. It allows at most m further forbidden residue
+classes of moduli greater than 16m². Each class is charged only after
+the noncoprime sieve primes have been removed. This is the finite sieve
+step of Theorem 5.1, conditional on its list and parameter hypotheses.
