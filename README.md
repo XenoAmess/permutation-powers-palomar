@@ -216,3 +216,12 @@ power of n for the original counts. The family in the construction
 satisfies the exponent bound and is effective. The normalization in
 Attain.Growth is r^n a_n / n^h, so h there corresponds to h+1 layers
 in equation (9).
+
+## Conditional transfer for Corollary 4.7
+
+The Gain configuration proves the changes of scale and the transfer
+from four groups of explicit hypotheses. These are the prime number
+theorem for theta and the prime count, the asymptotic for Landau's
+function, the uniform benefit inequalities, and the full residue-class
+covering bound. The hypotheses remain open in this proof package.
+PrimeInputs.full gives both lower bounds conditional on these inputs.
