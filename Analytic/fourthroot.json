@@ -1,0 +1,17 @@
+{
+  "challenge_module": "FourthRootStatement",
+  "solution_module": "FourthRoot",
+  "theorem_names": [
+    "Delay.minimum",
+    "FourthRoot.choose_ratio",
+    "FourthRoot.explicit",
+    "FourthRoot.limit",
+    "FourthRoot.separation",
+    "Landau.maximum"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

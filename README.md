@@ -298,3 +298,10 @@ of exponents for any finite union of progressions with finitely many
 exceptions. For ultimately periodic sets it derives such a decomposition
 from a period and a starting threshold. The list works uniformly for
 all roots and targets of the prescribed target length.
+
+## Theorem A.1 as a real inequality
+
+FourthRoot specializes the integer threshold of PowerTests.quartic.
+With c = 1/256 it gives the real fourth-root lower bound on H and
+the simultaneous upper bound by the maximal partition product.
+The ratio tends to infinity without any input from Corollary 4.7.
