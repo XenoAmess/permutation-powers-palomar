@@ -1,0 +1,14 @@
+{
+  "challenge_module": "AfterwordStatement",
+  "solution_module": "Afterword",
+  "theorem_names": [
+    "Afterword.bounds",
+    "Afterword.logarithmic",
+    "Afterword.unbounded"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
