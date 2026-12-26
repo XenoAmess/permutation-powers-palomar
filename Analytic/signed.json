@@ -1,0 +1,15 @@
+{
+  "challenge_module": "SignedStatement",
+  "solution_module": "SignedWindow",
+  "theorem_names": [
+    "SignedWindow.first",
+    "SignedWindow.pack",
+    "SignedWindow.packet_spec",
+    "SignedWindow.reduce"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

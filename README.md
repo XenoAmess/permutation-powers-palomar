@@ -173,3 +173,11 @@ to n. It gives their cost, the least common multiple characterization,
 divisibility of the binomial coefficients, and the middle coefficient
 lower bound. It includes the dyadic product estimate and applies the
 construction at n = floor(K/16) for m at least 2^56.
+
+## Signed shifts
+
+SignedWindow.first covers arbitrary finite sets of integer shifts in
+the open interval (-k,k), including empty sets and sets of size k.
+The proof translates negative residues and pads each nonempty list
+by duplicate tests. This gives a total cost at most 2m and proves
+the claimed order of growth with explicit constant 1400.
