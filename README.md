@@ -165,3 +165,11 @@ aggregation by prime and the transfer to the original forbidden lists.
 The PowerTests module under Analytic copies the original standard
 library proof bundle byte for byte. The two proofs use the same
 pinned Lean compiler.
+
+## Binomial proof
+
+The Middle check covers the proof using the maximal prime powers up
+to n. It gives their cost, the least common multiple characterization,
+divisibility of the binomial coefficients, and the middle coefficient
+lower bound. It includes the dyadic product estimate and applies the
+construction at n = floor(K/16) for m at least 2^56.

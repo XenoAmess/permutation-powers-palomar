@@ -1,0 +1,19 @@
+{
+  "challenge_module": "MiddleStatement",
+  "solution_module": "Middle",
+  "theorem_names": [
+    "Landau.maximum",
+    "Middle.at_scale",
+    "Middle.costs",
+    "Middle.divides",
+    "Middle.divides_order",
+    "Middle.dyadic",
+    "Middle.lcm",
+    "Middle.lower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
