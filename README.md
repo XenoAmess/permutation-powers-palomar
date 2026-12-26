@@ -245,3 +245,10 @@ for file links and credits. They are provided under the
 [Apache License 2.0](Analytic/LICENSE.oma) with the
 [upstream notices](Analytic/NOTICE.oma). The repository's MIT
 license continues to cover the original code for the paper.
+
+## Landau asymptotic
+
+Order proves the prime-power cost characterization of the original
+cycle-order maximum, the asymptotic mass of the primes up to a cutoff,
+and the upper and lower bounds giving log g(m) ~ sqrt(m log m).
+The local estimate is a separate question.

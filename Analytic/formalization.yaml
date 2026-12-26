@@ -1,7 +1,7 @@
 version: v0.4
 project:
   name: Finite Tests for Pattern Avoidance in Powers of Permutations
-  description: "Full residue coverage and its application to Corollary 4.7. The coverage proof was adapted from Left to Solve."
+  description: "Verification of the finite tests and quantitative bounds for powers of permutations."
   authors:
     - name: Jin Xu
       github: XenoAmess
@@ -32,7 +32,7 @@ sources:
     license: Apache-2.0
     note: "Third-party Apache-2.0 sources. Adapted Lean proofs in FullCoverBase and FullCoverH1 through H4. See their source headers, NOTICE.oma and LICENSE.oma."
 status:
-  scope: "Residue coverage and the reduction to two Landau estimates. The Landau estimates are hypotheses."
+  scope: "Landau asymptotic for the cycle-order maximum in Corollary 4.7. The separate local comparison is outside this check."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]
