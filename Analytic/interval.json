@@ -1,0 +1,28 @@
+{
+  "challenge_module": "IntervalSieveStatement",
+  "solution_module": "IntervalSieve",
+  "theorem_names": [
+    "IntervalSieve.adjacent",
+    "IntervalSieve.admissible",
+    "IntervalSieve.alternating",
+    "IntervalSieve.estimate",
+    "IntervalSieve.exact_count",
+    "IntervalSieve.expand",
+    "IntervalSieve.expand_main",
+    "IntervalSieve.indicator",
+    "IntervalSieve.lower",
+    "IntervalSieve.mass_nonneg",
+    "IntervalSieve.narrow",
+    "IntervalSieve.pointwise",
+    "IntervalSieve.product_bounds",
+    "IntervalSieve.rounding",
+    "IntervalSieve.sieve",
+    "IntervalSieve.split_class",
+    "IntervalSieve.uniform"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

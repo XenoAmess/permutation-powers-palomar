@@ -124,3 +124,12 @@ residue class is written as p dividing r(p) + j.
 Benefit checks the local comparison given the explicit benefit bounds
 and estimates in its hypotheses. These are conditional inequalities.
 The external asymptotic estimates in Corollary 4.7 remain open here.
+
+## Interval estimates
+
+IntervalSieve.uniform proves both bounds in the truncated sieve of
+Section 5 for arbitrary finite lists of pairwise coprime moduli and a
+coprime progression. The proof uses a bound for the difference of
+adjacent truncations weighted by a power of two. It proves the constants
+7/8 and 9/8 without an estimate for factorials. The global construction
+of the list and the asymptotic conclusion require additional steps.
