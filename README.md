@@ -290,3 +290,11 @@ Afterword proves the observation at the end of Section 6. The factor
 in the second lower bound of Corollary 4.7 tends to infinity, while
 its logarithm divided by sqrt(m log m) tends to zero. The questions
 about the leading constants remain open.
+
+## Single cycles and ultimately periodic sets
+
+Batches checks the order of a single block and constructs a finite list
+of exponents for any finite union of progressions with finitely many
+exceptions. For ultimately periodic sets it derives such a decomposition
+from a period and a starting threshold. The list works uniformly for
+all roots and targets of the prescribed target length.

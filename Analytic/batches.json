@@ -1,0 +1,16 @@
+{
+  "challenge_module": "BatchesStatement",
+  "solution_module": "Batches",
+  "theorem_names": [
+    "Batches.cycle",
+    "Batches.entries",
+    "Batches.finite_union",
+    "Batches.periodic",
+    "Batches.split"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

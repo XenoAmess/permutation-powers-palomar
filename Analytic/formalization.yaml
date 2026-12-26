@@ -17,7 +17,7 @@ sources:
     authors: ["Jin Xu"]
     type: article
     relationship: formalizes
-    location: "Preprint v1, Section 6, leading constant."
+    location: "Preprint v1, Sections 1 and 3."
     author_endorsement: participated
     license: CC-BY-4.0
   - title: Pattern avoidance in compositions and powers of permutations
@@ -32,7 +32,7 @@ sources:
     license: Apache-2.0
     note: "Third-party Apache-2.0 sources. Adapted Lean proofs in FullCoverBase, FullCoverH1 through H4 and StrongTheta. See their source headers, NOTICE.oma and LICENSE.oma."
 status:
-  scope: "Divergence and logarithmic size of the explicit factor of Corollary 4.7."
+  scope: "The order of a single block, finite unions of arithmetic progressions and ultimately periodic exponents."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]
