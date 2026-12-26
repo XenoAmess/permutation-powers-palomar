@@ -17,7 +17,7 @@ sources:
     authors: ["Jin Xu"]
     type: article
     relationship: formalizes
-    location: "Preprint v1, Corollary 4.7."
+    location: "Preprint v1, Lemma 3.2."
     author_endorsement: participated
     license: CC-BY-4.0
   - title: Pattern avoidance in compositions and powers of permutations
@@ -32,7 +32,7 @@ sources:
     license: Apache-2.0
     note: "Third-party Apache-2.0 sources. Adapted Lean proofs in FullCoverBase, FullCoverH1 through H4 and StrongTheta. See their source headers, NOTICE.oma and LICENSE.oma."
 status:
-  scope: "Local comparison for the cycle-order maximum and the unconditional Jacobsthal gain in Corollary 4.7."
+  scope: "The complex exponential expansion and Vandermonde argument for grouped affine residues in Lemma 3.2."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]

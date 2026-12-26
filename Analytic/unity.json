@@ -1,0 +1,23 @@
+{
+  "challenge_module": "UnityStatement",
+  "solution_module": "Unity",
+  "theorem_names": [
+    "Unity.affine",
+    "Unity.coefficients",
+    "Unity.collect",
+    "Unity.constant",
+    "Unity.detects",
+    "Unity.difference",
+    "Unity.expand",
+    "Unity.multiply",
+    "Unity.phase",
+    "Unity.powers",
+    "Unity.primitive",
+    "Unity.shift"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -275,3 +275,11 @@ JacobsthalGain.nearby gives the comparison with factor exp(41).
 JacobsthalGain.corollary uses the original definitions of H, g and Y
 and has no hypotheses. Earlier scope notes describe the individual
 intermediate checks, including the conditional reductions.
+
+## Roots of unity in the grouped window
+
+Unity supplements the integer proof of Lemma 3.2 with the proof in the
+paper. The product detects successful indices. Its bases are collected
+in a finite set with cardinality at most the product of the individual
+budgets. The Vandermonde argument proves that vanishing on the initial
+window forces every collected coefficient to vanish.
